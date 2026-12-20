@@ -12,35 +12,81 @@ ROW_Y=[18.0+16.0*r for r in range(6)]
 OUT_PAIR_X=[16.0+22.0*c for c in range(6)]
 OUT_Y=112.5
 
+from math import cos, sin, radians
+from fontTools.ttLib import TTFont
+from fontTools.pens.svgPathPen import SVGPathPen
+
+GOLD, WHITE, BLACK = '#f2c168', '#f7f5eb', '#101112'
+
+
 def generate():
     positions=[]
-    s=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH:g}mm" height="{HEIGHT:g}mm" viewBox="0 0 {WIDTH:g} {HEIGHT:g}" role="img" aria-labelledby="title desc">',
-       '<title id="title">b:raid 6×6 stereo matrix — 28 HP, paired input column</title>',
-       '<desc id="desc">Panel envelope 142 by 128.5 mm. Six L/R input pairs down the left, aligned with six knob rows. Thirty-six ten-millimetre knobs at 18 by 16 mm pitch. Six L/R output pairs along the bottom. Coordinates mark shaft and socket axes. Concept only, not a drilling drawing.</desc>',
-       '<rect x="0.25" y="0.25" width="141.5" height="128" rx="0.8" fill="#202925" stroke="#111a16" stroke-width="0.5"/>',
-       '<g font-family="DejaVu Sans, sans-serif" text-anchor="middle">']
-    def text(x,y,label,size=2.0,fill='#eee9da',weight='normal'):
-        s.append(f'<text x="{x:g}" y="{y:g}" font-size="{size:g}" fill="{fill}" font-weight="{weight}">{label}</text>')
-    def control(ref,kind,x,y,label):
-        s.append(f'<g id="{ref}" data-kind="{kind}" data-ref="{ref}" data-x-mm="{x:g}" data-y-mm="{y:g}" data-envelope-diameter-mm="10" transform="translate({x:g} {y:g})"><title>{label} — {ref}</title>')
-        if kind=='pot':
-            s.append('<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>')
-        else:
-            s.append('<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>')
-        s.append('</g>')
+    s=[f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{WIDTH:g}mm" height="{HEIGHT:g}mm" viewBox="0 0 {WIDTH:g} {HEIGHT:g}" stroke-linejoin="round" stroke-linecap="round">',
+       '<title>B:RAID / Stereo matrix / 28 HP — Gold hatch</title>',
+       '<desc>Front view with simulated ENIG, white legends and removable hardware overlay. Concept only.</desc>',
+       '<defs>',
+       '<pattern id="hatch" patternUnits="userSpaceOnUse" width=".64" height=".64" patternTransform="rotate(-45)"><rect width=".64" height=".22" fill="#f2c168"/></pattern>']
+    add=s.append
+    font=TTFont('/usr/share/fonts/opentype/urw-base35/NimbusSansNarrow-Bold.otf')
+    glyphs=font.getGlyphSet()
+    cmap=font.getBestCmap()
+
+    def label(x,y,value,height,width,color=WHITE):
+        # Outline the legends to keep their dimensions independent of the SVG viewer.
+        names=[cmap[ord(c)] for c in value]
+        span=sum(glyphs[n].width+40 for n in names)-40
+        add(f'<g aria-label="{value}" fill="{color}" transform="translate({x-width/2:g} {y:g}) scale({width/span:.8f} {-height/729:.8f})">')
+        pos=0
+        for n in names:
+            pen=SVGPathPen(glyphs)
+            glyphs[n].draw(pen)
+            if pen.getCommands():
+                add(f'<path transform="translate({pos} 0)" d="{pen.getCommands()}"/>')
+            pos+=glyphs[n].width+40
+        add('</g>')
+
+    def line(d,w=.32,color=GOLD,fill="none"):
+        add(f'<path d="{d}" fill="{fill}" stroke="{color}" stroke-width="{w}"/>')
+
+    def polar(a,r):
+        return f'{r*sin(radians(a)):.3f} {-r*cos(radians(a)):.3f}'
+
+    add('<g id="scale">')
+    line(f'M{polar(-150,5.55)} A5.55 5.55 0 1 1 {polar(150,5.55)}',.29)
+    for a in range(-150,0,15):
+        line(f'M{polar(a,6.17)} L{polar(a,7.15 if a%30==0 else 6.62)}',.32,WHITE if a%30==0 else GOLD)
+    line('M0 -6.17 L0 -7.15',.38,WHITE)
+    line(f'M{polar(6,6.13)} A6.13 6.13 0 0 1 {polar(150,6.13)} L{polar(150,7.44)} A7.44 7.44 0 0 0 {polar(6,7.44)} Z',.28,GOLD,'url(#hatch)')
+    add('</g><g id="knob"><circle r="4.92" fill="#17181a" stroke="#595a58" stroke-width=".16"/><circle r="4.23" fill="#28292b" stroke="#090909" stroke-width=".33"/>')
+    line('M0 -4.58 V-1.6',.59,WHITE)
+    add('</g><g id="jack"><circle r="4.9" fill="#777873" stroke="#babbb2" stroke-width=".2"/><circle r="4.21" fill="#c7c6bb"/><circle r="3.42" fill="#272829"/><circle r="2.66" fill="#878880"/><circle r="1.85" fill="#060708"/></g></defs>')
+    add(f'<rect width="142" height="128.5" fill="{BLACK}"/>')
     for x in [7.5,134.5]:
         for y in [3.0,125.5]:
-            s.append(f'<rect class="mount-slot-concept" x="{x-2.5:g}" y="{y-1.6:g}" width="5" height="3.2" rx="1.6" fill="#eee9da"/>')
-    text(16,6.6,'INPUTS',2.0,weight='bold')
-    text(85,6.6,'b:raid / 6 × 6 STEREO MATRIX',2.5,weight='bold')
-    s.append('<rect x="5.1" y="12.5" width="21.8" height="91" rx="1" fill="#2b3830"/>')
-    for side,x in [('L',10.5),('R',21.5)]:text(x,11.3,side,2.0)
+            add(f'<rect class="mount-slot-concept" x="{x-2.5:g}" y="{y-1.6:g}" width="5" height="3.2" rx="1.6" fill="#e6e5de"/>')
+    add('<g id="artwork">')
+    label(71,6.1,'B:RAID',4.85,18)
+    label(19.3,4.7,'INPUTS',2.45,11)
+    label(122,4.6,'6 × 6  STEREO',2.1,16,GOLD)
+    for x0 in [31,83]:
+        for phase in range(3):
+            pts=[f'{x0+i*28/124:g} {3.75+1.57*sin(radians(i*6+phase*120)):.3f}' for i in range(125)]
+            line('M'+' L'.join(pts),.29)
+    for x,side in [(10.5,'L'),(21.5,'R')]:
+        label(x,10.25,side,2.4,1.9,GOLD)
     for col,x in enumerate(POT_X,1):
-        text(x,11.3,f'OUT {col}',2.0,fill='#d8b46a')
-        s.append(f'<path d="M {x:g} 13 V 103" fill="none" stroke="#37473b" stroke-width="0.18"/>')
+        label(x,9.87,str(col),2.52,2.04)
+        for dx in [-1,1]:
+            line(f'M{x+dx*2} 8.7 h{dx*3.5}',.26)
+    hardware=['<g id="hardware">']
+    def control(ref,kind,x,y,label):
+        shape='knob' if kind=='pot' else 'jack'
+        hardware.append(f'<g id="{ref}" data-kind="{kind}" data-ref="{ref}" data-x-mm="{x:g}" data-y-mm="{y:g}" data-envelope-diameter-mm="10" transform="translate({x:g} {y:g})"><title>{label} — {ref}</title><use xlink:href="#{shape}"/></g>')
     for row,y in enumerate(ROW_Y,1):
-        s.append(f'<path d="M 30 {y:g} H 136" fill="none" stroke="#516153" stroke-width="0.25"/>')
-        text(2.6,y+0.65,str(row),2.0)
+        add(f'<rect x="4.4" y="{y-6.1}" width="23.2" height="12.2" rx="6.1" fill="none" stroke="{GOLD}" stroke-width=".42"/>')
+        label(30,y+1.35,str(row),2.7,2.12)
+        for x in POT_X:
+            add(f'<use xlink:href="#scale" x="{x}" y="{y}"/>')
         for side,x in [('L',10.5),('R',21.5)]:
             n=401+2*(row-1)+(side=='R') if row<6 else 421+(side=='R')
             ref=f'J{n}'
@@ -51,17 +97,28 @@ def generate():
             ref=f'RV{n}'
             control(ref,'pot',x,y,f'Input {row} to output {col}')
             positions.append([ref,'pot_axis',f'IN_{row}_TO_OUT_{col}',row,col,x,y,10])
-    s.append(f'<rect x="5.1" y="{OUT_Y-7:g}" width="131.8" height="12.5" rx="1" fill="#37382b"/>')
-    text(2.6,OUT_Y+0.6,'OUT',1.65,fill='#d8b46a',weight='bold')
+    for r,w in [(6.1,.42),(7.16,.33)]:
+        add(f'<rect x="{10.5-r}" y="{OUT_Y-r}" width="{121+2*r}" height="{2*r}" rx="{r}" fill="none" stroke="{GOLD}" stroke-width="{w}"/>')
     for channel,x in enumerate(OUT_PAIR_X,1):
+        label(x,123.22,str(channel),2.6,2.1)
         for side,dx in [('L',-5.5),('R',5.5)]:
             jx=x+dx
             n=410+channel+5*(side=='R') if channel<6 else 423+(side=='R')
             ref=f'J{n}'
-            text(jx,OUT_Y-5.8,f'{channel}{side}',1.8,fill='#d8b46a')
+            label(jx,123,side,1.98,1.63,GOLD)
             control(ref,'jack',jx,OUT_Y,f'OUTPUT {channel} {side}')
             positions.append([ref,'jack_axis',f'OUT_{channel}_{side}',channel,'',jx,OUT_Y,10])
-    text(71,125.8,'b:art instruments / 28 HP',2.0)
+    label(71,127.13,'MODUL.ARCORE',2.24,16.5)
+    for dy in [-1.35,0,1.35]:
+        add(f'<circle cx="60.65" cy="{126+dy}" r=".49" fill="{GOLD}"/>')
+    line('M80.55 126.3h1.75l1.45 -1.45',.27)
+    add(f'<circle cx="83.85" cy="124.74" r=".48" fill="none" stroke="{GOLD}" stroke-width=".27"/>')
+    label(19.3,127,'OUTPUTS',1.98,11)
+    line('M28 126 H57 M87 126 H128',.3)
+    for x in OUT_PAIR_X[:-1]:
+        line(f'M{x+11} 120.63 v2.64',.29)
+    add('</g>')
+    s.extend(hardware)
     s+=['</g>','</svg>']
     svg='\n'.join(s)+'\n';ET.fromstring(svg)
     (PROJECT/'panel-28hp-concept.svg').write_text(svg)

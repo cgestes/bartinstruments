@@ -22,11 +22,13 @@ Rows are inputs and columns are outputs. Each reference below is one physical du
 | 5 | RV421 | RV422 | RV423 | RV424 | RV425 | RV430 |
 | 6 | RV431 | RV432 | RV433 | RV434 | RV435 | RV436 |
 
+[JLCPCB prototype files, fit proof and assembly notes](jlcpcb/README.md)
+
 ## 28 HP panel and placement
 
 The panel concept is **142.0 × 128.5 mm**, within the 142.24 mm nominal width of 28 HP. A **140 × 110 mm** PCB is centered behind it at panel coordinates x = 1…141 mm, y = 9.25…119.25 mm. Panel coordinates use the front view, with the upper-left corner as the origin.
 
-[Panel concept](panel-28hp-concept.svg) · [Control centre coordinates](panel-28hp-centres.csv) · [KiCad PCB]((400)%20MATRIX%20MIXER.kicad_pcb) · [Rear PCB preview](pcb-back-preview.png)
+[Gold hatch panel](panel-28hp-concept.svg) · [PNG preview](panel-28hp-preview.png) · [Control centre coordinates](panel-28hp-centres.csv) · [KiCad PCB]((400)%20MATRIX%20MIXER.kicad_pcb) · [Rear PCB preview](pcb-back-preview.png)
 
 - Six L/R input pairs form a two-column bank on the left: x = 10.5 and 21.5 mm; y = 18, 34, 50, 66, 82, 98 mm. Each pair aligns with its mixer row.
 - The 6×6 knob grid has **18 × 16 mm pitch**. Shaft centres are x = 39.5, 57.5, 75.5, 93.5, 111.5, 129.5 mm and the same six row heights as the inputs.
@@ -34,6 +36,8 @@ The panel concept is **142.0 × 128.5 mm**, within the 142.24 mm nominal width o
 - Illustrated knob and jack envelopes are 10 mm in diameter. Larger knobs or plug housings need another spacing check.
 - Controls mount on the front; SMD audio circuitry and the existing 10-pin power header mount on the back. The right three pot columns are rotated 180° on the PCB, preserving their shaft centres and electrical pin assignments while providing space for the power header at (84.5, 50) mm.
 - Output summing resistors and feedback components are clustered around their amplifier rather than along the matrix rows. The circuit uses the original gain and attenuation topology, without extra mute switching.
+
+The front concept follows the Blanks de dingue J1 Gold Hatch finish. Gold represents exposed ENIG over black solder mask, with 0.22 mm diagonal openings on 0.64 mm pitch and warm white silkscreen. Hide the SVG group `hardware` to see the artwork alone. The illustration does not include fabrication layers. Regeneration uses Python fontTools and Nimbus Sans Narrow Bold from Debian’s fonts-urw-base35 package in place of DIN. The SVG contains outlined lettering. Refresh the PNG with `inkscape panel-28hp-concept.svg -w 1420 -o panel-28hp-preview.png`.
 
 The CSV records shaft/socket axes, not footprint origins. Pot and jack offsets are documented in [footprint-sources.json](footprint-sources.json). Control positions are locked in the PCB. The SVG is a spacing concept, not a drilling drawing: panel hole diameters, mounting slots, panel thickness, shaft/bushing lengths, control heights, cable access and rail clearances still need confirmation against the purchased parts. Start the mechanical review with a 2 mm panel. The earlier [42 HP concept](panel-42hp-concept.svg) is retained only for comparison.
 
