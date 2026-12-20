@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142mm" height="128.5mm" viewBox="0 0 142 128.5" role="img" aria-labelledby="title desc">
+<title id="title">b:raid 6×6 stereo matrix — 28 HP, paired input column</title>
+<desc id="desc">Panel envelope 142 by 128.5 mm. Six L/R input pairs down the left, aligned with six knob rows. Thirty-six ten-millimetre knobs at 18 by 16 mm pitch. Six L/R output pairs along the bottom. Coordinates mark shaft and socket axes. Concept only, not a drilling drawing.</desc>
+<rect x="0.25" y="0.25" width="141.5" height="128" rx="0.8" fill="#202925" stroke="#111a16" stroke-width="0.5"/>
+<g font-family="DejaVu Sans, sans-serif" text-anchor="middle">
+<rect class="mount-slot-concept" x="5" y="1.4" width="5" height="3.2" rx="1.6" fill="#eee9da"/>
+<rect class="mount-slot-concept" x="5" y="123.9" width="5" height="3.2" rx="1.6" fill="#eee9da"/>
+<rect class="mount-slot-concept" x="132" y="1.4" width="5" height="3.2" rx="1.6" fill="#eee9da"/>
+<rect class="mount-slot-concept" x="132" y="123.9" width="5" height="3.2" rx="1.6" fill="#eee9da"/>
+<text x="16" y="6.6" font-size="2" fill="#eee9da" font-weight="bold">INPUTS</text>
+<text x="85" y="6.6" font-size="2.5" fill="#eee9da" font-weight="bold">b:raid / 6 × 6 STEREO MATRIX</text>
+<rect x="5.1" y="12.5" width="21.8" height="91" rx="1" fill="#2b3830"/>
+<text x="10.5" y="11.3" font-size="2" fill="#eee9da" font-weight="normal">L</text>
+<text x="21.5" y="11.3" font-size="2" fill="#eee9da" font-weight="normal">R</text>
+<text x="39.5" y="11.3" font-size="2" fill="#d8b46a" font-weight="normal">OUT 1</text>
+<path d="M 39.5 13 V 103" fill="none" stroke="#37473b" stroke-width="0.18"/>
+<text x="57.5" y="11.3" font-size="2" fill="#d8b46a" font-weight="normal">OUT 2</text>
+<path d="M 57.5 13 V 103" fill="none" stroke="#37473b" stroke-width="0.18"/>
+<text x="75.5" y="11.3" font-size="2" fill="#d8b46a" font-weight="normal">OUT 3</text>
+<path d="M 75.5 13 V 103" fill="none" stroke="#37473b" stroke-width="0.18"/>
+<text x="93.5" y="11.3" font-size="2" fill="#d8b46a" font-weight="normal">OUT 4</text>
+<path d="M 93.5 13 V 103" fill="none" stroke="#37473b" stroke-width="0.18"/>
+<text x="111.5" y="11.3" font-size="2" fill="#d8b46a" font-weight="normal">OUT 5</text>
+<path d="M 111.5 13 V 103" fill="none" stroke="#37473b" stroke-width="0.18"/>
+<text x="129.5" y="11.3" font-size="2" fill="#d8b46a" font-weight="normal">OUT 6</text>
+<path d="M 129.5 13 V 103" fill="none" stroke="#37473b" stroke-width="0.18"/>
+<path d="M 30 18 H 136" fill="none" stroke="#516153" stroke-width="0.25"/>
+<text x="2.6" y="18.65" font-size="2" fill="#eee9da" font-weight="normal">1</text>
+<g id="J401" data-kind="jack" data-ref="J401" data-x-mm="10.5" data-y-mm="18" data-envelope-diameter-mm="10" transform="translate(10.5 18)"><title>INPUT 1 L — J401</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<g id="J402" data-kind="jack" data-ref="J402" data-x-mm="21.5" data-y-mm="18" data-envelope-diameter-mm="10" transform="translate(21.5 18)"><title>INPUT 1 R — J402</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<g id="RV401" data-kind="pot" data-ref="RV401" data-x-mm="39.5" data-y-mm="18" data-envelope-diameter-mm="10" transform="translate(39.5 18)"><title>Input 1 to output 1 — RV401</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV402" data-kind="pot" data-ref="RV402" data-x-mm="57.5" data-y-mm="18" data-envelope-diameter-mm="10" transform="translate(57.5 18)"><title>Input 1 to output 2 — RV402</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV403" data-kind="pot" data-ref="RV403" data-x-mm="75.5" data-y-mm="18" data-envelope-diameter-mm="10" transform="translate(75.5 18)"><title>Input 1 to output 3 — RV403</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV404" data-kind="pot" data-ref="RV404" data-x-mm="93.5" data-y-mm="18" data-envelope-diameter-mm="10" transform="translate(93.5 18)"><title>Input 1 to output 4 — RV404</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV405" data-kind="pot" data-ref="RV405" data-x-mm="111.5" data-y-mm="18" data-envelope-diameter-mm="10" transform="translate(111.5 18)"><title>Input 1 to output 5 — RV405</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV426" data-kind="pot" data-ref="RV426" data-x-mm="129.5" data-y-mm="18" data-envelope-diameter-mm="10" transform="translate(129.5 18)"><title>Input 1 to output 6 — RV426</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<path d="M 30 34 H 136" fill="none" stroke="#516153" stroke-width="0.25"/>
+<text x="2.6" y="34.65" font-size="2" fill="#eee9da" font-weight="normal">2</text>
+<g id="J403" data-kind="jack" data-ref="J403" data-x-mm="10.5" data-y-mm="34" data-envelope-diameter-mm="10" transform="translate(10.5 34)"><title>INPUT 2 L — J403</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<g id="J404" data-kind="jack" data-ref="J404" data-x-mm="21.5" data-y-mm="34" data-envelope-diameter-mm="10" transform="translate(21.5 34)"><title>INPUT 2 R — J404</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<g id="RV406" data-kind="pot" data-ref="RV406" data-x-mm="39.5" data-y-mm="34" data-envelope-diameter-mm="10" transform="translate(39.5 34)"><title>Input 2 to output 1 — RV406</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV407" data-kind="pot" data-ref="RV407" data-x-mm="57.5" data-y-mm="34" data-envelope-diameter-mm="10" transform="translate(57.5 34)"><title>Input 2 to output 2 — RV407</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV408" data-kind="pot" data-ref="RV408" data-x-mm="75.5" data-y-mm="34" data-envelope-diameter-mm="10" transform="translate(75.5 34)"><title>Input 2 to output 3 — RV408</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV409" data-kind="pot" data-ref="RV409" data-x-mm="93.5" data-y-mm="34" data-envelope-diameter-mm="10" transform="translate(93.5 34)"><title>Input 2 to output 4 — RV409</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV410" data-kind="pot" data-ref="RV410" data-x-mm="111.5" data-y-mm="34" data-envelope-diameter-mm="10" transform="translate(111.5 34)"><title>Input 2 to output 5 — RV410</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV427" data-kind="pot" data-ref="RV427" data-x-mm="129.5" data-y-mm="34" data-envelope-diameter-mm="10" transform="translate(129.5 34)"><title>Input 2 to output 6 — RV427</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<path d="M 30 50 H 136" fill="none" stroke="#516153" stroke-width="0.25"/>
+<text x="2.6" y="50.65" font-size="2" fill="#eee9da" font-weight="normal">3</text>
+<g id="J405" data-kind="jack" data-ref="J405" data-x-mm="10.5" data-y-mm="50" data-envelope-diameter-mm="10" transform="translate(10.5 50)"><title>INPUT 3 L — J405</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<g id="J406" data-kind="jack" data-ref="J406" data-x-mm="21.5" data-y-mm="50" data-envelope-diameter-mm="10" transform="translate(21.5 50)"><title>INPUT 3 R — J406</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<g id="RV411" data-kind="pot" data-ref="RV411" data-x-mm="39.5" data-y-mm="50" data-envelope-diameter-mm="10" transform="translate(39.5 50)"><title>Input 3 to output 1 — RV411</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV412" data-kind="pot" data-ref="RV412" data-x-mm="57.5" data-y-mm="50" data-envelope-diameter-mm="10" transform="translate(57.5 50)"><title>Input 3 to output 2 — RV412</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV413" data-kind="pot" data-ref="RV413" data-x-mm="75.5" data-y-mm="50" data-envelope-diameter-mm="10" transform="translate(75.5 50)"><title>Input 3 to output 3 — RV413</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV414" data-kind="pot" data-ref="RV414" data-x-mm="93.5" data-y-mm="50" data-envelope-diameter-mm="10" transform="translate(93.5 50)"><title>Input 3 to output 4 — RV414</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV415" data-kind="pot" data-ref="RV415" data-x-mm="111.5" data-y-mm="50" data-envelope-diameter-mm="10" transform="translate(111.5 50)"><title>Input 3 to output 5 — RV415</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV428" data-kind="pot" data-ref="RV428" data-x-mm="129.5" data-y-mm="50" data-envelope-diameter-mm="10" transform="translate(129.5 50)"><title>Input 3 to output 6 — RV428</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<path d="M 30 66 H 136" fill="none" stroke="#516153" stroke-width="0.25"/>
+<text x="2.6" y="66.65" font-size="2" fill="#eee9da" font-weight="normal">4</text>
+<g id="J407" data-kind="jack" data-ref="J407" data-x-mm="10.5" data-y-mm="66" data-envelope-diameter-mm="10" transform="translate(10.5 66)"><title>INPUT 4 L — J407</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<g id="J408" data-kind="jack" data-ref="J408" data-x-mm="21.5" data-y-mm="66" data-envelope-diameter-mm="10" transform="translate(21.5 66)"><title>INPUT 4 R — J408</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<g id="RV416" data-kind="pot" data-ref="RV416" data-x-mm="39.5" data-y-mm="66" data-envelope-diameter-mm="10" transform="translate(39.5 66)"><title>Input 4 to output 1 — RV416</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV417" data-kind="pot" data-ref="RV417" data-x-mm="57.5" data-y-mm="66" data-envelope-diameter-mm="10" transform="translate(57.5 66)"><title>Input 4 to output 2 — RV417</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV418" data-kind="pot" data-ref="RV418" data-x-mm="75.5" data-y-mm="66" data-envelope-diameter-mm="10" transform="translate(75.5 66)"><title>Input 4 to output 3 — RV418</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV419" data-kind="pot" data-ref="RV419" data-x-mm="93.5" data-y-mm="66" data-envelope-diameter-mm="10" transform="translate(93.5 66)"><title>Input 4 to output 4 — RV419</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV420" data-kind="pot" data-ref="RV420" data-x-mm="111.5" data-y-mm="66" data-envelope-diameter-mm="10" transform="translate(111.5 66)"><title>Input 4 to output 5 — RV420</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV429" data-kind="pot" data-ref="RV429" data-x-mm="129.5" data-y-mm="66" data-envelope-diameter-mm="10" transform="translate(129.5 66)"><title>Input 4 to output 6 — RV429</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<path d="M 30 82 H 136" fill="none" stroke="#516153" stroke-width="0.25"/>
+<text x="2.6" y="82.65" font-size="2" fill="#eee9da" font-weight="normal">5</text>
+<g id="J409" data-kind="jack" data-ref="J409" data-x-mm="10.5" data-y-mm="82" data-envelope-diameter-mm="10" transform="translate(10.5 82)"><title>INPUT 5 L — J409</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<g id="J410" data-kind="jack" data-ref="J410" data-x-mm="21.5" data-y-mm="82" data-envelope-diameter-mm="10" transform="translate(21.5 82)"><title>INPUT 5 R — J410</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<g id="RV421" data-kind="pot" data-ref="RV421" data-x-mm="39.5" data-y-mm="82" data-envelope-diameter-mm="10" transform="translate(39.5 82)"><title>Input 5 to output 1 — RV421</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV422" data-kind="pot" data-ref="RV422" data-x-mm="57.5" data-y-mm="82" data-envelope-diameter-mm="10" transform="translate(57.5 82)"><title>Input 5 to output 2 — RV422</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV423" data-kind="pot" data-ref="RV423" data-x-mm="75.5" data-y-mm="82" data-envelope-diameter-mm="10" transform="translate(75.5 82)"><title>Input 5 to output 3 — RV423</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV424" data-kind="pot" data-ref="RV424" data-x-mm="93.5" data-y-mm="82" data-envelope-diameter-mm="10" transform="translate(93.5 82)"><title>Input 5 to output 4 — RV424</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV425" data-kind="pot" data-ref="RV425" data-x-mm="111.5" data-y-mm="82" data-envelope-diameter-mm="10" transform="translate(111.5 82)"><title>Input 5 to output 5 — RV425</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV430" data-kind="pot" data-ref="RV430" data-x-mm="129.5" data-y-mm="82" data-envelope-diameter-mm="10" transform="translate(129.5 82)"><title>Input 5 to output 6 — RV430</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<path d="M 30 98 H 136" fill="none" stroke="#516153" stroke-width="0.25"/>
+<text x="2.6" y="98.65" font-size="2" fill="#eee9da" font-weight="normal">6</text>
+<g id="J421" data-kind="jack" data-ref="J421" data-x-mm="10.5" data-y-mm="98" data-envelope-diameter-mm="10" transform="translate(10.5 98)"><title>INPUT 6 L — J421</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<g id="J422" data-kind="jack" data-ref="J422" data-x-mm="21.5" data-y-mm="98" data-envelope-diameter-mm="10" transform="translate(21.5 98)"><title>INPUT 6 R — J422</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<g id="RV431" data-kind="pot" data-ref="RV431" data-x-mm="39.5" data-y-mm="98" data-envelope-diameter-mm="10" transform="translate(39.5 98)"><title>Input 6 to output 1 — RV431</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV432" data-kind="pot" data-ref="RV432" data-x-mm="57.5" data-y-mm="98" data-envelope-diameter-mm="10" transform="translate(57.5 98)"><title>Input 6 to output 2 — RV432</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV433" data-kind="pot" data-ref="RV433" data-x-mm="75.5" data-y-mm="98" data-envelope-diameter-mm="10" transform="translate(75.5 98)"><title>Input 6 to output 3 — RV433</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV434" data-kind="pot" data-ref="RV434" data-x-mm="93.5" data-y-mm="98" data-envelope-diameter-mm="10" transform="translate(93.5 98)"><title>Input 6 to output 4 — RV434</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV435" data-kind="pot" data-ref="RV435" data-x-mm="111.5" data-y-mm="98" data-envelope-diameter-mm="10" transform="translate(111.5 98)"><title>Input 6 to output 5 — RV435</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<g id="RV436" data-kind="pot" data-ref="RV436" data-x-mm="129.5" data-y-mm="98" data-envelope-diameter-mm="10" transform="translate(129.5 98)"><title>Input 6 to output 6 — RV436</title>
+<circle r="4.85" fill="#d5d4c6" stroke="#f2f0e2" stroke-width="0.3"/><circle r="4.05" fill="#bbbcae"/><path d="M 0 -4.25 V -1.6" stroke="#27372c" stroke-width="0.6" stroke-linecap="round"/>
+</g>
+<rect x="5.1" y="105.5" width="131.8" height="12.5" rx="1" fill="#37382b"/>
+<text x="2.6" y="113.1" font-size="1.65" fill="#d8b46a" font-weight="bold">OUT</text>
+<text x="10.5" y="106.7" font-size="1.8" fill="#d8b46a" font-weight="normal">1L</text>
+<g id="J411" data-kind="jack" data-ref="J411" data-x-mm="10.5" data-y-mm="112.5" data-envelope-diameter-mm="10" transform="translate(10.5 112.5)"><title>OUTPUT 1 L — J411</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<text x="21.5" y="106.7" font-size="1.8" fill="#d8b46a" font-weight="normal">1R</text>
+<g id="J416" data-kind="jack" data-ref="J416" data-x-mm="21.5" data-y-mm="112.5" data-envelope-diameter-mm="10" transform="translate(21.5 112.5)"><title>OUTPUT 1 R — J416</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<text x="32.5" y="106.7" font-size="1.8" fill="#d8b46a" font-weight="normal">2L</text>
+<g id="J412" data-kind="jack" data-ref="J412" data-x-mm="32.5" data-y-mm="112.5" data-envelope-diameter-mm="10" transform="translate(32.5 112.5)"><title>OUTPUT 2 L — J412</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<text x="43.5" y="106.7" font-size="1.8" fill="#d8b46a" font-weight="normal">2R</text>
+<g id="J417" data-kind="jack" data-ref="J417" data-x-mm="43.5" data-y-mm="112.5" data-envelope-diameter-mm="10" transform="translate(43.5 112.5)"><title>OUTPUT 2 R — J417</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<text x="54.5" y="106.7" font-size="1.8" fill="#d8b46a" font-weight="normal">3L</text>
+<g id="J413" data-kind="jack" data-ref="J413" data-x-mm="54.5" data-y-mm="112.5" data-envelope-diameter-mm="10" transform="translate(54.5 112.5)"><title>OUTPUT 3 L — J413</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<text x="65.5" y="106.7" font-size="1.8" fill="#d8b46a" font-weight="normal">3R</text>
+<g id="J418" data-kind="jack" data-ref="J418" data-x-mm="65.5" data-y-mm="112.5" data-envelope-diameter-mm="10" transform="translate(65.5 112.5)"><title>OUTPUT 3 R — J418</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<text x="76.5" y="106.7" font-size="1.8" fill="#d8b46a" font-weight="normal">4L</text>
+<g id="J414" data-kind="jack" data-ref="J414" data-x-mm="76.5" data-y-mm="112.5" data-envelope-diameter-mm="10" transform="translate(76.5 112.5)"><title>OUTPUT 4 L — J414</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<text x="87.5" y="106.7" font-size="1.8" fill="#d8b46a" font-weight="normal">4R</text>
+<g id="J419" data-kind="jack" data-ref="J419" data-x-mm="87.5" data-y-mm="112.5" data-envelope-diameter-mm="10" transform="translate(87.5 112.5)"><title>OUTPUT 4 R — J419</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<text x="98.5" y="106.7" font-size="1.8" fill="#d8b46a" font-weight="normal">5L</text>
+<g id="J415" data-kind="jack" data-ref="J415" data-x-mm="98.5" data-y-mm="112.5" data-envelope-diameter-mm="10" transform="translate(98.5 112.5)"><title>OUTPUT 5 L — J415</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<text x="109.5" y="106.7" font-size="1.8" fill="#d8b46a" font-weight="normal">5R</text>
+<g id="J420" data-kind="jack" data-ref="J420" data-x-mm="109.5" data-y-mm="112.5" data-envelope-diameter-mm="10" transform="translate(109.5 112.5)"><title>OUTPUT 5 R — J420</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<text x="120.5" y="106.7" font-size="1.8" fill="#d8b46a" font-weight="normal">6L</text>
+<g id="J423" data-kind="jack" data-ref="J423" data-x-mm="120.5" data-y-mm="112.5" data-envelope-diameter-mm="10" transform="translate(120.5 112.5)"><title>OUTPUT 6 L — J423</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<text x="131.5" y="106.7" font-size="1.8" fill="#d8b46a" font-weight="normal">6R</text>
+<g id="J424" data-kind="jack" data-ref="J424" data-x-mm="131.5" data-y-mm="112.5" data-envelope-diameter-mm="10" transform="translate(131.5 112.5)"><title>OUTPUT 6 R — J424</title>
+<circle r="4.85" fill="#aab1a9" stroke="#e1e3dc" stroke-width="0.3"/><circle r="3" fill="#1a211e" stroke="#727f74" stroke-width="0.3"/><circle r="1.75" fill="#070d09"/>
+</g>
+<text x="71" y="125.8" font-size="2" fill="#eee9da" font-weight="normal">b:art instruments / 28 HP</text>
+</g>
+</svg>

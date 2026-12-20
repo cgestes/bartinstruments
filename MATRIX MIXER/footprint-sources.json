@@ -1,0 +1,37 @@
+[
+  {
+    "original_unavailable_id": "b-art_eurorack:Alpha9mmDUALGANG wave4",
+    "selected_footprint": "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical",
+    "source": "KiCad 9.0.2 installed footprint distribution",
+    "upstream_reference": "https://github.com/KiCad/kicad-footprints/blob/master/Potentiometer_THT.pretty/Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical.kicad_mod",
+    "sha256": "a714f8c5025ceef33a095a81993c85c330a62e828861cc90dd8d5efddf8468b3",
+    "pad_names": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "axis_offset_mm": [
+      7.5,
+      2.5
+    ]
+  },
+  {
+    "original_unavailable_id": "b-art_eurorack:THONKICONN MONO wave5",
+    "selected_footprint": "Matrix_Mixer_Controls:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles",
+    "source": "KiCad 9.0.2 installed footprint distribution",
+    "upstream_reference": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_Audio.pretty/Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles.kicad_mod",
+    "sha256": "f8762d35b43c56566f69076966e57d0f04d7949ccba5f5e5d107e8462ee97c55",
+    "pad_names": [
+      "S",
+      "T",
+      "TN"
+    ],
+    "axis_offset_mm": [
+      0,
+      6.48
+    ]
+  }
+]
