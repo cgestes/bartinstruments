@@ -1,0 +1,29 @@
+Value,Footprint,LCSC,MPN,Qty per board,Indexed stock,Description,JLCPCB
+100n,C_0402_1005Metric,C307331,CL05B104KB54PNC,76,24005815,100nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,https://jlcpcb.com/partdetail/C307331
+22p,C_0402_1005Metric,C1555,0402CG220J500NT,12,1979984,22pF 50V C0G ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,https://jlcpcb.com/partdetail/C1555
+100p,C_0402_1005Metric,C1546,0402CG101J500NT,24,3984949,100pF 50V C0G ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,https://jlcpcb.com/partdetail/C1546
+560p,C_0402_1005Metric,C967570,0402CG561J500NT,24,37567,50V 560pF C0G ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,https://jlcpcb.com/partdetail/C967570
+10u 35V,C_0603_1608Metric,C194427,GRM188R6YA106MA73D,8,244335,10uF 35V X5R ±20% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,https://jlcpcb.com/partdetail/C194427
+2.2u,C_0805_2012Metric,C277470,CC0805KKX7R8BB225,12,561961,2.2uF 25V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,https://jlcpcb.com/partdetail/C277470
+B5819W,D_SOD-123,C2943878,B5819W,2,1565424,-65℃~+125℃ 1A 40V 50uA 580mV@1A 9A Independent SOD-123 Schottky Diodes ROHS,https://jlcpcb.com/partdetail/C2943878
+BV12C,D_SOD-323,C41419044,BV12C,24,20961,-55℃~+150℃ 12A 12V 13.3V 1pF 1uA 30V 350W Bidirectional ESD IEC 61000-4-2 SOD-323 ESD and Surge Protection (TVS/ESD) ROHS,https://jlcpcb.com/partdetail/C41419044
+BH254VS-10P,IDC-Header_2x05_P2.54mm_Vertical_SMD,C492446,BH254VS-10P,1,6018,"-40℃~+105℃ 2 2.54mm 2.54mm 250V 2x5P 3A 5 IDC Header Surface Mount,Vertical SMD,P=2.54mm IDC Connectors ROHS",https://jlcpcb.com/partdetail/C492446
+GREEN,LED_0402_1005Metric,C74338,16-213/GHC-YR1S1/3T,12,321411,-40℃~+85℃ 110mW 120° 168.5mcd 20mA 3.3V 518nm 528nm Discrete Diode Green Water Clear 0402 LED Indication - Discrete ROHS,https://jlcpcb.com/partdetail/C74338
+RED,LED_0402_1005Metric,C71911,16-213SDRC/S530-A3/TR8,12,31365,-40℃~+85℃ 120° 20mA 2V 43mcd 639nm 650nm Red Water Clear 0402 LED Indication - Discrete ROHS,https://jlcpcb.com/partdetail/C71911
+6.8k,R_0402_1005Metric,C25917,0402WGF6801TCE,24,112651,-55℃~+155℃ 50V 6.8kΩ 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C25917
+110k,R_0402_1005Metric,C25745,0402WGF1103TCE,24,462309,-55℃~+155℃ 110kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C25745
+33k,R_0402_1005Metric,C728559,RT0402BRD0733KL,36,9782,-55℃~+155℃ 33kΩ 50V 62.5mW Thin Film Resistor ±0.1% ±25ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C728559
+2.2k,R_0402_1005Metric,C25879,0402WGF2201TCE,48,2038473,-55℃~+155℃ 2.2kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C25879
+4.7k,R_0402_1005Metric,C25900,0402WGF4701TCE,12,16063321,-55℃~+155℃ 4.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C25900
+10k,R_0402_1005Metric,C190095,RT0402BRD0710KL,145,649236,-55℃~+155℃ 10kΩ 50V 62.5mW Thin Film Resistor ±0.1% ±25ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C190095
+3.3k,R_0402_1005Metric,C25890,0402WGF3301TCE,12,1940787,-55℃~+155℃ 3.3kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C25890
+1M,R_0402_1005Metric,C26083,0402WGF1004TCE,12,2050671,-55℃~+155℃ 1MΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C26083
+1k,R_0402_1005Metric,C11702,0402WGF1001TCE,13,14385321,-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C11702
+499,R_0402_1005Metric,C4125,0402WGF4990TCE,24,509734,-55℃~+155℃ 499Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C4125
+20k,R_0402_1005Metric,C25765,0402WGF2002TCE,1,2427830,-55℃~+155℃ 20kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C25765
+100k,R_0402_1005Metric,C25741,0402WGF1003TCE,1,9721665,-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C25741
+2k,R_0603_1608Metric,C22975,0603WAF2001T5E,12,11836427,-55℃~+155℃ 100mW 2kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C22975
+0.1,R_0805_2012Metric,C327057,RL0805FR-7W0R1L,2,55449,100mΩ 250mW Thick Film Resistor ±1% ±600ppm/℃ 0805 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C327057
+BAV70,SOT-23,C2501,"BAV70,215",24,1516324,1 Pair Common Cathode 1.25V@150mA 100V 215mA 250mW 4A 4ns 500nA@80V SOT-23 Switching Diodes ROHS,https://jlcpcb.com/partdetail/C2501
+LM339B,TSSOP14_Pin1,C7430196,LM339BIPWR,6,4276,-40℃~+125℃ 0.5nA 1us 1us 2V~36V 3.5nA 36V 370uV 800uA Four channels TTL、CMOS TSSOP-14 Comparators ROHS,https://jlcpcb.com/partdetail/C7430196
+OPA1679,TSSOP14_Pin1,C2057264,OPA1679IPWR,18,9839,-40℃~+85℃ 0.0001% 2.25V~18V、4.5V~36V 2.5mA 4-Channel ESD protection TSSOP-14 Audio Amplifiers ROHS,https://jlcpcb.com/partdetail/C2057264

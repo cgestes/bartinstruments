@@ -1,0 +1,6 @@
+Item,Qty per board,Locations,Check
+SSI2164S-TU,6,"U600,U601,U602,U603,U604,U605","SOIC-16 narrow, 1.27 mm pitch. Pin 1 lower right in rear view."
+Alpha RD902F-40-00D dual A10k,36,"RV401,RV402,RV403,RV404,RV405,RV406,RV407,RV408,RV409,RV410,RV411,RV412,RV413,RV414,RV415,RV416,RV417,RV418,RV419,RV420,RV421,RV422,RV423,RV424,RV425,RV426,RV427,RV428,RV429,RV430,RV431,RV432,RV433,RV434,RV435,RV436","Confirm taper, shaft and panel height on sample."
+QingPu WQP-PJ398SM,24,"J401,J402,J403,J404,J405,J406,J407,J408,J409,J410,J411,J412,J413,J414,J415,J416,J417,J418,J419,J420,J421,J422,J423,J424","Confirm bushing, normal contact and stack height."
+MTS-103 SPDT ON-OFF-ON,6,"SW1,SW2,SW3,SW4,SW5,SW6","Maintained, three pins. Check lever direction and lug fit."
+Clear light guide,12,Input 1-6 and output 1-6,See mechanical/guide.step.

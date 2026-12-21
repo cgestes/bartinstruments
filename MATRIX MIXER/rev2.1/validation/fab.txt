@@ -1,0 +1,5 @@
+PASS 7202 tracks, 1063 through vias, 360 round component holes and 18 plated switch slots
+PASS Top 426 mask and 48 paste openings match copper and placements
+PASS Bottom 1988 mask and 1514 paste openings match copper and placements
+PASS 28 order codes, 621 placements, 75 polarized orientations, 96 bare VCA pads and lower negative stripe
+PASS 140 x 110 main, 141.9 x 128.5 panel, 78 apertures and four NPTH rack slots
