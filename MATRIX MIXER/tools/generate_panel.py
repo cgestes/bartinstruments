@@ -6,7 +6,7 @@ import io
 import xml.etree.ElementTree as ET
 
 PROJECT=Path(__file__).resolve().parents[1]
-WIDTH,HEIGHT=142.0,128.5
+WIDTH,HEIGHT=141.9,128.5
 POT_X=[39.5+18.0*c for c in range(6)]
 ROW_Y=[18.0+16.0*r for r in range(6)]
 OUT_PAIR_X=[16.0+22.0*c for c in range(6)]
@@ -60,7 +60,7 @@ def generate():
     add('</g><g id="knob"><circle r="4.92" fill="#17181a" stroke="#595a58" stroke-width=".16"/><circle r="4.23" fill="#28292b" stroke="#090909" stroke-width=".33"/>')
     line('M0 -4.58 V-1.6',.59,WHITE)
     add('</g><g id="jack"><circle r="4.9" fill="#777873" stroke="#babbb2" stroke-width=".2"/><circle r="4.21" fill="#c7c6bb"/><circle r="3.42" fill="#272829"/><circle r="2.66" fill="#878880"/><circle r="1.85" fill="#060708"/></g></defs>')
-    add(f'<rect width="142" height="128.5" fill="{BLACK}"/>')
+    add(f'<rect width="141.9" height="128.5" fill="{BLACK}"/>')
     for x in [7.5,134.5]:
         for y in [3.0,125.5]:
             add(f'<rect class="mount-slot-concept" x="{x-2.5:g}" y="{y-1.6:g}" width="5" height="3.2" rx="1.6" fill="#e6e5de"/>')

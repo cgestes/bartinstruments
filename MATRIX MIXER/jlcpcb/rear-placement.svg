@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1250" viewBox="0 0 140 125"><rect width="140" height="125" fill="#121619"/><g fill="#e9e7da" font-family="DejaVu Sans" font-size="2"><text x="3" y="4">B:RAID    /    REAR VIEW    /    TOP ↑</text><text x="3" y="8" fill="#f2c168">Gold = U401–409 pin 1 (lower right)     /     Red = J141 pins 1–2 (−12 V)</text></g><g transform="translate(0 11)"><rect width="140" height="110" fill="#203932"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1250" viewBox="0 0 140 125"><rect width="140" height="125" fill="#121619"/><g fill="#e9e7da" font-family="DejaVu Sans" font-size="2"><text x="3" y="4">B:RAID    /    REAR VIEW    /    TOP ↑</text><text x="3" y="8" fill="#f2c168">Gold = IC pin 1   /   Cyan = D101, D102 cathodes   /   Red = J141 pins 1–2 (−12 V)</text></g><g transform="translate(0 11)"><rect width="140" height="110" fill="#203932"/>
 <g><title>C102 10u 35V</title>
 <rect x="47.8250" y="40.2750" width="0.9" height="0.95" fill="#aec2b8"/>
 <rect x="46.2750" y="40.2750" width="0.9" height="0.95" fill="#aec2b8"/>
@@ -183,6 +183,40 @@
 <rect x="6.6900" y="88.9500" width="0.62" height="0.56" fill="#aec2b8"/>
 <rect x="6.6900" y="87.9900" width="0.62" height="0.56" fill="#aec2b8"/>
 </g>
+<g><title>C443 10u 35V</title>
+<rect x="113.0250" y="44.5750" width="0.95" height="0.9" fill="#aec2b8"/>
+<rect x="113.0250" y="43.0250" width="0.95" height="0.9" fill="#aec2b8"/>
+</g>
+<g><title>C444 10u 35V</title>
+<rect x="113.0250" y="53.5750" width="0.95" height="0.9" fill="#aec2b8"/>
+<rect x="113.0250" y="52.0250" width="0.95" height="0.9" fill="#aec2b8"/>
+</g>
+<g><title>C445 10u 35V</title>
+<rect x="85.5250" y="84.5750" width="0.95" height="0.9" fill="#aec2b8"/>
+<rect x="85.5250" y="83.0250" width="0.95" height="0.9" fill="#aec2b8"/>
+</g>
+<g><title>C446 10u 35V</title>
+<rect x="85.5250" y="93.5750" width="0.95" height="0.9" fill="#aec2b8"/>
+<rect x="85.5250" y="92.0250" width="0.95" height="0.9" fill="#aec2b8"/>
+</g>
+<g><title>C447 10u 35V</title>
+<rect x="31.5250" y="84.5750" width="0.95" height="0.9" fill="#aec2b8"/>
+<rect x="31.5250" y="83.0250" width="0.95" height="0.9" fill="#aec2b8"/>
+</g>
+<g><title>C448 10u 35V</title>
+<rect x="31.5250" y="93.5750" width="0.95" height="0.9" fill="#aec2b8"/>
+<rect x="31.5250" y="92.0250" width="0.95" height="0.9" fill="#aec2b8"/>
+</g>
+<g><title>D101 B5819W</title>
+<rect x="57.7000" y="26.6500" width="0.9" height="1.2" fill="#54eaf4"/>
+<rect x="54.4000" y="26.6500" width="0.9" height="1.2" fill="#aec2b8"/>
+<text x="56.5" y="27.65" text-anchor="middle" fill="white" font-size="1.18" font-family="DejaVu Sans">D101</text>
+</g>
+<g><title>D102 B5819W</title>
+<rect x="57.7000" y="53.6500" width="0.9" height="1.2" fill="#54eaf4"/>
+<rect x="54.4000" y="53.6500" width="0.9" height="1.2" fill="#aec2b8"/>
+<text x="56.5" y="54.65" text-anchor="middle" fill="white" font-size="1.18" font-family="DejaVu Sans">D102</text>
+</g>
 <g><title>D401 BV12C</title>
 <rect x="126.1500" y="13.5250" width="0.6" height="0.45" fill="#aec2b8"/>
 <rect x="128.2500" y="13.5250" width="0.6" height="0.45" fill="#aec2b8"/>
@@ -279,17 +313,17 @@
 <rect x="5.1500" y="108.0250" width="0.6" height="0.45" fill="#aec2b8"/>
 <rect x="7.2500" y="108.0250" width="0.6" height="0.45" fill="#aec2b8"/>
 </g>
-<g><title>J141 IDC CONN</title>
-<rect x="57.4500" y="45.3300" width="3.15" height="1.0" fill="#ff5555"/>
-<rect x="52.4000" y="45.3300" width="3.15" height="1.0" fill="#ff5555"/>
-<rect x="57.4500" y="42.7900" width="3.15" height="1.0" fill="#aec2b8"/>
-<rect x="52.4000" y="42.7900" width="3.15" height="1.0" fill="#aec2b8"/>
-<rect x="57.4500" y="40.2500" width="3.15" height="1.0" fill="#aec2b8"/>
-<rect x="52.4000" y="40.2500" width="3.15" height="1.0" fill="#aec2b8"/>
-<rect x="57.4500" y="37.7100" width="3.15" height="1.0" fill="#aec2b8"/>
-<rect x="52.4000" y="37.7100" width="3.15" height="1.0" fill="#aec2b8"/>
-<rect x="57.4500" y="35.1700" width="3.15" height="1.0" fill="#aec2b8"/>
-<rect x="52.4000" y="35.1700" width="3.15" height="1.0" fill="#aec2b8"/>
+<g><title>J141 BH254VS-10P</title>
+<rect x="57.8000" y="45.3200" width="5.0" height="1.02" fill="#ff5555"/>
+<rect x="50.2000" y="45.3200" width="5.0" height="1.02" fill="#ff5555"/>
+<rect x="57.8000" y="42.7800" width="5.0" height="1.02" fill="#aec2b8"/>
+<rect x="50.2000" y="42.7800" width="5.0" height="1.02" fill="#aec2b8"/>
+<rect x="57.8000" y="40.2400" width="5.0" height="1.02" fill="#aec2b8"/>
+<rect x="50.2000" y="40.2400" width="5.0" height="1.02" fill="#aec2b8"/>
+<rect x="57.8000" y="37.7000" width="5.0" height="1.02" fill="#aec2b8"/>
+<rect x="50.2000" y="37.7000" width="5.0" height="1.02" fill="#aec2b8"/>
+<rect x="57.8000" y="35.1600" width="5.0" height="1.02" fill="#aec2b8"/>
+<rect x="50.2000" y="35.1600" width="5.0" height="1.02" fill="#aec2b8"/>
 <text x="56.5" y="41.15" text-anchor="middle" fill="white" font-size="1.18" font-family="DejaVu Sans">J141</text>
 </g>
 <g><title>R137 0.1</title>
@@ -300,21 +334,21 @@
 <rect x="42.3000" y="41.6500" width="1.4" height="1.025" fill="#aec2b8"/>
 <rect x="42.3000" y="39.8250" width="1.4" height="1.025" fill="#aec2b8"/>
 </g>
-<g><title>R401 100</title>
-<rect x="111.7400" y="12.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="110.7200" y="12.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<g><title>R401 2k</title>
+<rect x="113.0250" y="11.0250" width="0.95" height="0.8" fill="#aec2b8"/>
+<rect x="113.0250" y="12.6750" width="0.95" height="0.8" fill="#aec2b8"/>
 </g>
-<g><title>R402 100</title>
-<rect x="116.2400" y="14.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="115.2200" y="14.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<g><title>R402 2k</title>
+<rect x="116.5250" y="15.0250" width="0.95" height="0.8" fill="#aec2b8"/>
+<rect x="116.5250" y="16.6750" width="0.95" height="0.8" fill="#aec2b8"/>
 </g>
 <g><title>R403 1M</title>
-<rect x="108.7200" y="12.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="109.7400" y="12.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="110.7200" y="12.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="111.7400" y="12.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R404 1M</title>
-<rect x="116.1800" y="16.9900" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="116.1800" y="15.9700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="116.1800" y="18.9900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="116.1800" y="17.9700" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R405 10k</title>
 <rect x="106.6800" y="87.9700" width="0.64" height="0.54" fill="#aec2b8"/>
@@ -337,8 +371,8 @@
 <rect x="34.6800" y="88.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R410 10k</title>
-<rect x="105.6800" y="83.9700" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="105.6800" y="84.9900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="114.6800" y="86.4700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="114.6800" y="87.4900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R411 10k</title>
 <rect x="87.6800" y="83.9700" width="0.64" height="0.54" fill="#aec2b8"/>
@@ -353,24 +387,24 @@
 <rect x="51.6800" y="84.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R414 10k</title>
-<rect x="33.6800" y="83.9700" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="33.6800" y="84.9900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="33.1800" y="83.9700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="33.1800" y="84.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
-<g><title>R415 100</title>
-<rect x="116.2400" y="18.4300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="115.2200" y="18.4300" width="0.54" height="0.64" fill="#aec2b8"/>
+<g><title>R415 2k</title>
+<rect x="116.9250" y="20.2750" width="0.8" height="0.95" fill="#aec2b8"/>
+<rect x="115.2750" y="20.2750" width="0.8" height="0.95" fill="#aec2b8"/>
 </g>
-<g><title>R416 100</title>
-<rect x="110.7400" y="19.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="109.7200" y="19.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<g><title>R416 2k</title>
+<rect x="113.0250" y="22.1750" width="0.95" height="0.8" fill="#aec2b8"/>
+<rect x="113.0250" y="20.5250" width="0.95" height="0.8" fill="#aec2b8"/>
 </g>
 <g><title>R417 1M</title>
-<rect x="115.1800" y="20.4900" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="115.1800" y="19.4700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="115.1800" y="17.9700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="115.1800" y="18.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R418 1M</title>
-<rect x="107.7200" y="19.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="108.7400" y="19.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="110.7200" y="19.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="111.7400" y="19.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R419 10k</title>
 <rect x="106.6800" y="83.9700" width="0.64" height="0.54" fill="#aec2b8"/>
@@ -385,16 +419,16 @@
 <rect x="70.6800" y="84.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R422 10k</title>
-<rect x="54.7500" y="87.9400" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="53.7300" y="87.9400" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="53.6800" y="86.9700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="53.6800" y="87.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R423 10k</title>
-<rect x="34.6800" y="83.9700" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="34.6800" y="84.9900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="34.1800" y="83.9700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="34.1800" y="84.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R424 10k</title>
-<rect x="105.6800" y="81.9700" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="105.6800" y="82.9900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="105.1800" y="81.9700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="105.1800" y="82.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R425 10k</title>
 <rect x="87.6800" y="81.9700" width="0.64" height="0.54" fill="#aec2b8"/>
@@ -409,28 +443,28 @@
 <rect x="50.6800" y="83.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R428 10k</title>
-<rect x="32.6800" y="82.9700" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="32.6800" y="83.9900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="33.1800" y="81.9700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="33.1800" y="82.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
-<g><title>R429 100</title>
-<rect x="111.7400" y="44.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="110.7200" y="44.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<g><title>R429 2k</title>
+<rect x="114.9250" y="41.2750" width="0.8" height="0.95" fill="#aec2b8"/>
+<rect x="113.2750" y="41.2750" width="0.8" height="0.95" fill="#aec2b8"/>
 </g>
-<g><title>R430 100</title>
-<rect x="116.2400" y="46.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="115.2200" y="46.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<g><title>R430 2k</title>
+<rect x="116.5250" y="47.0250" width="0.95" height="0.8" fill="#aec2b8"/>
+<rect x="116.5250" y="48.6750" width="0.95" height="0.8" fill="#aec2b8"/>
 </g>
 <g><title>R431 1M</title>
-<rect x="108.7200" y="44.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="109.7400" y="44.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="106.1800" y="45.9700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="106.1800" y="46.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R432 1M</title>
-<rect x="116.1800" y="48.9900" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="116.1800" y="47.9700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="115.2200" y="49.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="116.2400" y="49.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R433 10k</title>
-<rect x="104.6800" y="82.4700" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="104.6800" y="83.4900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="108.7400" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="107.7200" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R434 10k</title>
 <rect x="88.6800" y="81.9700" width="0.64" height="0.54" fill="#aec2b8"/>
@@ -445,8 +479,8 @@
 <rect x="53.6800" y="85.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R437 10k</title>
-<rect x="33.6800" y="81.9700" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="33.6800" y="82.9900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="34.1800" y="81.9700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="34.1800" y="82.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R438 10k</title>
 <rect x="105.1800" y="79.9700" width="0.64" height="0.54" fill="#aec2b8"/>
@@ -465,32 +499,32 @@
 <rect x="49.6800" y="82.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R442 10k</title>
-<rect x="31.6800" y="81.9700" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="31.6800" y="82.9900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="32.1800" y="80.9700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="32.1800" y="81.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
-<g><title>R443 100</title>
-<rect x="116.2400" y="50.4300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="115.2200" y="50.4300" width="0.54" height="0.64" fill="#aec2b8"/>
+<g><title>R443 2k</title>
+<rect x="116.9250" y="51.2750" width="0.8" height="0.95" fill="#aec2b8"/>
+<rect x="115.2750" y="51.2750" width="0.8" height="0.95" fill="#aec2b8"/>
 </g>
-<g><title>R444 100</title>
-<rect x="110.7400" y="51.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="109.7200" y="51.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<g><title>R444 2k</title>
+<rect x="113.0250" y="57.1750" width="0.95" height="0.8" fill="#aec2b8"/>
+<rect x="113.0250" y="55.5250" width="0.95" height="0.8" fill="#aec2b8"/>
 </g>
 <g><title>R445 1M</title>
-<rect x="115.1800" y="52.4900" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="115.1800" y="51.4700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="114.7200" y="52.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="115.7400" y="52.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R446 1M</title>
-<rect x="107.7200" y="51.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="108.7400" y="51.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="106.1800" y="50.9900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="106.1800" y="49.9700" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R447 10k</title>
-<rect x="103.6800" y="81.4700" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="103.6800" y="82.4900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="104.1800" y="81.9700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="104.1800" y="82.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R448 10k</title>
-<rect x="92.6800" y="81.4700" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="92.6800" y="82.4900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="89.6800" y="81.4700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="89.6800" y="82.4900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R449 10k</title>
 <rect x="71.6800" y="81.4700" width="0.64" height="0.54" fill="#aec2b8"/>
@@ -501,8 +535,8 @@
 <rect x="52.6800" y="84.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R451 10k</title>
-<rect x="34.6800" y="81.4700" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="34.6800" y="82.4900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="35.1800" y="81.4700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="35.1800" y="82.4900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R452 10k</title>
 <rect x="104.1800" y="78.9700" width="0.64" height="0.54" fill="#aec2b8"/>
@@ -521,28 +555,28 @@
 <rect x="48.6800" y="81.4900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R456 10k</title>
-<rect x="30.6800" y="80.4700" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="30.6800" y="81.4900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="31.1800" y="80.4700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="31.1800" y="81.4900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
-<g><title>R457 100</title>
-<rect x="113.6800" y="75.9700" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="113.6800" y="76.9900" width="0.64" height="0.54" fill="#aec2b8"/>
+<g><title>R457 2k</title>
+<rect x="113.5250" y="75.0250" width="0.95" height="0.8" fill="#aec2b8"/>
+<rect x="113.5250" y="76.6750" width="0.95" height="0.8" fill="#aec2b8"/>
 </g>
-<g><title>R458 100</title>
-<rect x="116.2400" y="78.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="115.2200" y="78.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<g><title>R458 2k</title>
+<rect x="116.5250" y="79.0250" width="0.95" height="0.8" fill="#aec2b8"/>
+<rect x="116.5250" y="80.6750" width="0.95" height="0.8" fill="#aec2b8"/>
 </g>
 <g><title>R459 1M</title>
-<rect x="111.7200" y="76.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="112.7400" y="76.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="111.2200" y="76.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="112.2400" y="76.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R460 1M</title>
-<rect x="116.1800" y="80.9900" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="116.1800" y="79.9700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="116.1800" y="82.9900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="116.1800" y="81.9700" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R461 10k</title>
-<rect x="98.6800" y="81.4700" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="98.6800" y="82.4900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="104.7400" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="103.7200" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R462 10k</title>
 <rect x="90.6800" y="81.4700" width="0.64" height="0.54" fill="#aec2b8"/>
@@ -557,8 +591,8 @@
 <rect x="51.6800" y="82.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R465 10k</title>
-<rect x="26.6800" y="81.4700" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="26.6800" y="82.4900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="35.1800" y="83.4700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="35.1800" y="84.4900" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R466 10k</title>
 <rect x="106.2400" y="78.9300" width="0.54" height="0.64" fill="#aec2b8"/>
@@ -577,8 +611,8 @@
 <rect x="47.7400" y="80.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R470 10k</title>
-<rect x="28.7200" y="80.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="29.7400" y="80.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="29.2200" y="80.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="30.2400" y="80.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R471 10k</title>
 <rect x="106.6800" y="89.9700" width="0.64" height="0.54" fill="#aec2b8"/>
@@ -625,8 +659,8 @@
 <rect x="104.7400" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R482 10k</title>
-<rect x="85.7200" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="86.7400" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="79.7200" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="80.7400" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R483 10k</title>
 <rect x="67.7200" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
@@ -637,16 +671,16 @@
 <rect x="50.7400" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R485 10k</title>
-<rect x="31.7200" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="32.7400" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="25.7200" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="26.7400" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R486 10k</title>
 <rect x="103.7200" y="84.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 <rect x="104.7400" y="84.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R487 10k</title>
-<rect x="85.7200" y="84.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="86.7400" y="84.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="79.7200" y="84.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="80.7400" y="84.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R488 10k</title>
 <rect x="67.7200" y="84.9300" width="0.54" height="0.64" fill="#aec2b8"/>
@@ -657,8 +691,8 @@
 <rect x="50.7400" y="84.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R490 10k</title>
-<rect x="31.7200" y="84.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="32.7400" y="84.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="25.7200" y="84.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="26.7400" y="84.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R491 10k</title>
 <rect x="95.6800" y="89.9700" width="0.64" height="0.54" fill="#aec2b8"/>
@@ -705,8 +739,8 @@
 <rect x="103.7200" y="92.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R502 1k</title>
-<rect x="86.7400" y="92.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="85.7200" y="92.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="88.2400" y="93.4300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="87.2200" y="93.4300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R503 1k</title>
 <rect x="68.7400" y="92.9300" width="0.54" height="0.64" fill="#aec2b8"/>
@@ -717,16 +751,16 @@
 <rect x="44.6800" y="91.9700" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R505 1k</title>
-<rect x="26.6800" y="92.9900" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="26.6800" y="91.9700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="26.6800" y="93.9900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="26.6800" y="92.9700" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R506 1k</title>
 <rect x="104.7400" y="93.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 <rect x="103.7200" y="93.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R507 1k</title>
-<rect x="86.7400" y="93.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="85.7200" y="93.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="88.2400" y="92.4300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="87.2200" y="92.4300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R508 1k</title>
 <rect x="62.6800" y="92.9900" width="0.64" height="0.54" fill="#aec2b8"/>
@@ -737,8 +771,8 @@
 <rect x="43.6800" y="91.9700" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R510 1k</title>
-<rect x="25.6800" y="92.9900" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="25.6800" y="91.9700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="25.6800" y="93.9900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="25.6800" y="92.9700" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R511 10k</title>
 <rect x="16.6800" y="87.9700" width="0.64" height="0.54" fill="#aec2b8"/>
@@ -812,29 +846,29 @@
 <rect x="7.6800" y="92.9900" width="0.64" height="0.54" fill="#aec2b8"/>
 <rect x="7.6800" y="91.9700" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
-<g><title>R529 100</title>
-<rect x="113.7400" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="112.7200" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<g><title>R529 2k</title>
+<rect x="114.9250" y="84.2750" width="0.8" height="0.95" fill="#aec2b8"/>
+<rect x="113.2750" y="84.2750" width="0.8" height="0.95" fill="#aec2b8"/>
 </g>
-<g><title>R530 100</title>
-<rect x="110.7400" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="109.7200" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<g><title>R530 2k</title>
+<rect x="113.0250" y="87.6750" width="0.95" height="0.8" fill="#aec2b8"/>
+<rect x="113.0250" y="86.0250" width="0.95" height="0.8" fill="#aec2b8"/>
 </g>
 <g><title>R531 1M</title>
-<rect x="114.2400" y="84.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="113.2200" y="84.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="111.2200" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="112.2400" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R532 1M</title>
-<rect x="107.7200" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="108.7400" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="106.1800" y="82.9900" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="106.1800" y="81.9700" width="0.64" height="0.54" fill="#aec2b8"/>
 </g>
 <g><title>R533 10k</title>
 <rect x="106.7400" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 <rect x="105.7200" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R534 10k</title>
-<rect x="88.7400" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="87.7200" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="90.7400" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="89.7200" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R535 10k</title>
 <rect x="70.7400" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
@@ -845,16 +879,16 @@
 <rect x="42.7400" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R537 10k</title>
-<rect x="25.6800" y="84.9900" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="25.6800" y="83.9700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="23.7200" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="24.7400" y="91.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R538 10k</title>
 <rect x="109.2400" y="92.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 <rect x="108.2200" y="92.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R539 10k</title>
-<rect x="90.7400" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
-<rect x="89.7200" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="92.7400" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="91.7200" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R540 10k</title>
 <rect x="72.7400" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
@@ -865,8 +899,8 @@
 <rect x="44.7400" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R542 10k</title>
-<rect x="26.6800" y="84.4900" width="0.64" height="0.54" fill="#aec2b8"/>
-<rect x="26.6800" y="83.4700" width="0.64" height="0.54" fill="#aec2b8"/>
+<rect x="25.7200" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
+<rect x="26.7400" y="83.9300" width="0.54" height="0.64" fill="#aec2b8"/>
 </g>
 <g><title>R543 10k</title>
 <rect x="7.6800" y="84.9900" width="0.64" height="0.54" fill="#aec2b8"/>

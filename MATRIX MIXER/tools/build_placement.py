@@ -30,7 +30,7 @@ ns.SetNetclass('Power',power)
 nets={}
 for n in root.find('nets'):
     name=n.get('name');net=k.NETINFO_ITEM(board,name,int(n.get('code')));board.Add(net);nets[name]=net
-    if name in ['+12V','-12V']:
+    if name in ['+12V','-12V','/RAW_POS','/RAW_NEG']:
         net.SetNetClass(power)
         ns.SetNetclassPatternAssignment(name,'Power')
 mm=lambda point:(k.ToMM(point.x),k.ToMM(point.y))
@@ -105,7 +105,7 @@ for i,x in enumerate([39.5,57.5,75.5,93.5,111.5,129.5]):
 
 # Search legal back-side positions, scoring short signal connections. Supply and
 # ground nets use explicit local targets instead of their board-wide centroids.
-rails={'GND','+12V','-12V'}
+rails={'GND','+12V','-12V','/RAW_POS','/RAW_NEG'}
 
 def place(ref,ideal,radius=10,step=0.5):
     fp=footprints[ref];best=None
@@ -130,7 +130,9 @@ def place(ref,ideal,radius=10,step=0.5):
     _,x,y,angle=best;fp.SetOrientationDegrees(angle);fp.SetPosition(vec(x,y));register(ref)
     return x,y
 
-place('J141',(84.5,50),12,0.5)
+fp=footprints['J141'];fp.SetPosition(vec(84.5,50));assert legal(courtyard(fp));register('J141')
+for ref,y in [('D101',36.5),('D102',63.5)]:
+    fp=footprints[ref];fp.SetPosition(vec(84.5,y));assert legal(courtyard(fp));register(ref)
 print('Power connector:',mm(footprints['J141'].GetPosition()),'angle',footprints['J141'].GetOrientationDegrees(),flush=True)
 
 bypass={}
@@ -146,6 +148,8 @@ for ref in axes:
 
 def ideal_for(ref):
     fp=footprints[ref]
+    if ref in ['C443','C444','C445','C446','C447','C448']:
+        i=int(ref[1:])-443;return 3,[(30,58),(57.5,98),(111.5,98)][i//2]
     if ref in bypass:
         u,pin=bypass[ref];pt=mm(footprints[u].FindPadByNumber(pin).GetPosition());return 2,pt
     if ref in mixing:
@@ -177,7 +181,7 @@ while remaining:
     if len(remaining)%25==0:print('Placed',len(placed),'of',len(components),flush=True)
 
 board.BuildConnectivity()
-assert len(board.GetFootprints())==286
+assert len(board.GetFootprints())==294
 for ref,fp in footprints.items():
     for pad in fp.Pads():
         key=(ref,pad.GetNumber())
@@ -188,12 +192,21 @@ if args.layers==4:
     zone.SetThermalReliefGap(k.FromMM(.3));zone.SetThermalReliefSpokeWidth(k.FromMM(.3));zone.SetIslandRemovalMode(k.ISLAND_REMOVAL_MODE_ALWAYS)
     zone.Outline().NewOutline()
     for x,y in [(1.3,9.55),(140.7,9.55),(140.7,118.95),(1.3,118.95)]:zone.Outline().Append(k.FromMM(x),k.FromMM(y))
-    board.Add(zone);assert k.ZONE_FILLER(board).Fill(board.Zones())
+    board.Add(zone);board.BuildConnectivity()
 k.SaveBoard(str(W/'placement.kicad_pcb'),board)
 # The router uses 0.15 mm generic clearance; inset its boundary by 0.15 mm
 # to preserve the project's 0.30 mm copper-to-board-edge requirement.
 edge.SetStart(vec(1.15,9.4));edge.SetEnd(vec(140.85,119.1))
 assert k.ExportSpecctraDSN(board,str(W/'matrix.dsn'))
+# Prevent same-net vias in paste apertures, including during fanout.
+dsn=W/'matrix.dsn'
+keep=[]
+for fp in footprints.values():
+    for pad in fp.Pads():
+        if pad.GetDrillSize().x:continue
+        x,y,a,b=bb(pad)
+        keep.append(f'    (via_keepout "" (rect B.Cu {x*1000:.2f} {-b*1000:.2f} {a*1000:.2f} {-y*1000:.2f}))')
+dsn.write_text(dsn.read_text().replace('    (plane GND','\n'.join(keep)+'\n    (plane GND').replace('(width 200)','(width 150)'))
 edge.SetStart(vec(1,9.25));edge.SetEnd(vec(141,119.25))
 report={'copper_layers':args.layers,'board_panel_bounds_mm':[1,9.25,141,119.25],'component_count':len(footprints),'net_count':len(nets),'control_axes':axes,'placements':{ref:{'x_mm':mm(fp.GetPosition())[0],'y_mm':mm(fp.GetPosition())[1],'angle_deg':fp.GetOrientationDegrees(),'side':'B' if fp.IsFlipped() else 'F'} for ref,fp in footprints.items()}}
 (W/'placement.json').write_text(json.dumps(report,indent=2)+'\n')

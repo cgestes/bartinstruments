@@ -2,7 +2,7 @@
   (general (thickness 2.0))
   (paper "A4")
   (title_block (title "MODUL.ARCORE / Braid 28 HP") (rev "J1")
-    (comment 1 "Natural FR4 / black solder mask / ENIG / white legend both faces"))
+    (comment 1 "Natural FR4 / black solder mask / ENIG / white front legend"))
   (layers (0 "F.Cu" signal) (2 "B.Cu" signal)
     (5 "F.SilkS" user "F.Silkscreen") (7 "B.SilkS" user "B.Silkscreen")
     (1 "F.Mask" user) (3 "B.Mask" user) (13 "F.Paste" user) (15 "B.Paste" user)
@@ -22,7 +22,7 @@
     (pad_to_mask_clearance 0))
   (net 0 "")
 
-(gr_rect (start 0 0)(end 142 128.5)(stroke(width 0.1)(type default))(fill none)(layer "Edge.Cuts"))
+(gr_rect (start 0 0)(end 141.9 128.5)(stroke(width 0.1)(type default))(fill none)(layer "Edge.Cuts"))
 (gr_circle (center 10.5 18.0)(end 13.600 18.0)(stroke(width 0.1)(type default))(fill none)(layer "Edge.Cuts"))
 (gr_circle (center 21.5 18.0)(end 24.600 18.0)(stroke(width 0.1)(type default))(fill none)(layer "Edge.Cuts"))
 (gr_circle (center 39.5 18.0)(end 43.100 18.0)(stroke(width 0.1)(type default))(fill none)(layer "Edge.Cuts"))

@@ -24,7 +24,7 @@ def read_netlist(path):
 def verify(path, baseline=None):
     components, nets, pins = read_netlist(path)
     counts = Counter(re.match(r'\D+', ref)[0] for ref in components)
-    assert counts == {'R':146,'C':46,'D':24,'J':25,'RV':36,'U':9}, counts
+    assert counts == {'R':146,'C':52,'D':26,'J':25,'RV':36,'U':9}, counts
 
     def value(ref):
         return components[ref].findtext('value')
@@ -62,7 +62,7 @@ def verify(path, baseline=None):
     for row in range(6):
         jacks = [f'J{401+2*row}',f'J{402+2*row}'] if row<5 else ['J421','J422']
         same((jacks[0],'T'),(jacks[1],'TN'))
-        assert nets[net(jacks[0],'TN')] == {(jacks[0],'TN')}
+        assert net(jacks[0],'TN')==gnd
         for side, (bottom,wiper,top) in enumerate([(1,2,3),(4,5,6)]):
             amp,out,minus,plus = input_amplifiers[row][side]
             source = net(amp,out)
@@ -71,7 +71,7 @@ def verify(path, baseline=None):
             assert nets[source] == {(amp,str(out)),(amp,str(minus))} | {(ref,str(top)) for ref in matrix[row]}
             assert net(jacks[side],'S') == gnd
             assert value(jacks[side]) == f'IN_{row+1}_{"LR"[side]}'
-            one_between('R','100',net(jacks[side],'T'),net(amp,plus))
+            one_between('R','2k',net(jacks[side],'T'),net(amp,plus))
             one_between('R','1M',net(amp,plus),gnd)
             one_between('D','BV12C',net(jacks[side],'T'),gnd)
             for col, pot in enumerate(matrix[row]):
@@ -114,9 +114,13 @@ def verify(path, baseline=None):
         assert value(ref)=='OPA1679'
         assert net(ref,4)=='+12V' and net(ref,11)=='-12V'
         assert all((ref,str(pin)) in pins for pin in range(1,15))
-    for pin in [1,2]: assert net('J141',pin)=='-12V'
+    # Pin 1 is the cathode. Each raw supply must end at one diode.
+    for raw, pair, diode, rawpin, rail in [('/RAW_NEG',[1,2],'D102',1,'-12V'),('/RAW_POS',[9,10],'D101',2,'+12V')]:
+        assert nets[raw]=={('J141',str(p)) for p in pair}|{(diode,str(rawpin))}
+        assert value(diode)=='B5819W' and net(diode,3-rawpin)==rail
+        assert len(between('C','10u 35V',rail,gnd))==3
     for pin in range(3,9): assert net('J141',pin)==gnd
-    for pin in [9,10]: assert net('J141',pin)=='+12V'
+
     # Nine local bypasses plus the original connector bypass on each rail.
     assert len(between('C','100n','+12V',gnd))==10
     assert len(between('C','100n','-12V',gnd))==10
@@ -127,17 +131,23 @@ def verify(path, baseline=None):
         for ref,c in old_components.items():
             for field in ['value','footprint']:
                 expected=c.findtext(field)
+                if ref=='J141':
+                    expected='BH254VS-10P' if field=='value' else 'Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical_SMD'
+                if ref.startswith('R') and c.findtext('value')=='100':
+                    expected='2k' if field=='value' else 'Resistor_SMD:R_0603_1608Metric'
                 if field=='footprint':
-                    expected={'b-art_eurorack:Alpha9mmDUALGANG wave4': 'Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical', 'b-art_eurorack:THONKICONN MONO wave5': 'Matrix_Mixer_Controls:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles'}.get(expected,expected)
+                    expected={'b-art_eurorack:Alpha9mmDUALGANG wave4': 'Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded', 'b-art_eurorack:THONKICONN MONO wave5': 'Matrix_Mixer_Controls:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles'}.get(expected,expected)
                 assert components[ref].findtext(field)==expected, (ref,field)
         # U403 C/D positive inputs move from ground to the sixth input pair.
         retained = set(old_pins)-{('U403','10'),('U403','12')}
+        retained-={('J141',str(p)) for p in (1,2,9,10)}
+        retained-={(f'J{p}','TN') for p in (401,403,405,407,409)}
         def projected(groups):
             return {frozenset(members & retained) for members in groups.values() if members & retained}
         assert projected(old_nets)==projected(nets), 'Existing connections changed beyond the two reused spare inputs'
-    print('PASS: 286 components; 36 stereo / 72 mono crosspoints; 12 input buffers; 12 two-stage outputs; normalled inputs; 9 powered quads with rail bypasses.')
+    print('PASS: 294 components; 36 stereo / 72 mono crosspoints; 12 input buffers; 12 two-stage outputs; normalled inputs; 9 powered quads with rail bypasses.')
     if baseline:
-        print('PASS: original values and connectivity preserved except the reused spare inputs; footprint changes match the two documented control replacements.')
+        print('PASS: baseline preserved outside documented protection, control and normalling changes.')
 
 
 if __name__=='__main__':

@@ -7,7 +7,7 @@
 	(title_block
 		(title "6x6 Stereo Matrix Mixer (b:raid)")
 		(date "2026-02-01")
-		(rev "1.1")
+		(rev "1.2")
 		(company "b:art instruments")
 	)
 	(lib_symbols
@@ -2044,7 +2044,156 @@
 		)
 		(embedded_fonts no)
 	)
-	)
+	(symbol "Device:D_Schottky"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Schottky"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "diode Schottky"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "D_Schottky_0_1"
+			(polyline
+				(pts
+					(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_Schottky_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))
 	(junction
 		(at 394.97 105.41)
 		(diameter 0)
@@ -2123,12 +2272,7 @@
 		(color 0 0 0 0)
 		(uuid "1224dca6-086c-41c7-ba5a-73c1902fc4ff")
 	)
-	(junction
-		(at 76.2 247.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "133f3bfb-3452-4e83-bc8b-bc1cbad1a382")
-	)
+
 	(junction
 		(at 153.67 179.07)
 		(diameter 0)
@@ -2405,12 +2549,7 @@
 		(color 0 0 0 0)
 		(uuid "33d23c81-246f-49d9-be5b-71831a665122")
 	)
-	(junction
-		(at 60.96 267.97)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "364b8474-a6e7-4145-9db0-10d2c399bc0b")
-	)
+
 	(junction
 		(at 318.77 105.41)
 		(diameter 0)
@@ -2927,12 +3066,7 @@
 		(color 0 0 0 0)
 		(uuid "7de0299a-b430-45af-947c-d945ca92350a")
 	)
-	(junction
-		(at 60.96 247.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7e81d768-314b-47d7-82da-9cd74b7428ce")
-	)
+
 	(junction
 		(at 55.88 247.65)
 		(diameter 0)
@@ -3299,12 +3433,7 @@
 		(color 0 0 0 0)
 		(uuid "b9d5bbdd-8481-4a16-ac0c-d815e7cf7892")
 	)
-	(junction
-		(at 76.2 267.97)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb06a2d7-1f25-4660-b0cf-098ff1d291af")
-	)
+
 	(junction
 		(at 330.2 77.47)
 		(diameter 0)
@@ -3713,13 +3842,137 @@
 		(color 0 0 0 0)
 		(uuid "feefb3dc-8600-452b-8677-25947b9ed11f")
 	)
-	(no_connect
-		(at 38.1 95.25)
-		(uuid "08a266da-880d-4ba3-a650-44c83c5fbf83")
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 95.25 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e53abcef-3108-4e98-909c-8e28fc47f268")
+		(property "Reference" "#PWR6095"
+			(at 38.1 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8fc63d21-5fbc-463e-8f73-769b5fd0dadf")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR6095")
+					(unit 1)
+				)
+			)
+		)
 	)
-	(no_connect
-		(at 38.1 72.39)
-		(uuid "13327324-84d3-472c-9779-ecddbd13dd17")
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 72.39 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cae304fd-81ec-4eff-8de0-71da0d86b779")
+		(property "Reference" "#PWR6072"
+			(at 38.1 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fd79fc16-9e6f-4f40-8da8-737958e18178")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR6072")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(no_connect
 		(at 331.47 223.52)
@@ -3741,9 +3994,71 @@
 		(at 306.07 223.52)
 		(uuid "685c1a1e-e8c5-4800-bd25-2d2881dc0715")
 	)
-	(no_connect
-		(at 38.1 26.67)
-		(uuid "6ed0b9d1-b197-4eb5-841a-a6a166121564")
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 26.67 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ac697921-b528-48fa-8f50-538cbad09dd8")
+		(property "Reference" "#PWR6026"
+			(at 38.1 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a9fcf27b-fddd-4aa6-aab0-13683ce528b0")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR6026")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(no_connect
 		(at 382.27 223.52)
@@ -3761,13 +4076,137 @@
 		(at 140.97 223.52)
 		(uuid "c9868c97-e916-46e9-bb2a-8dea3b6df1df")
 	)
-	(no_connect
-		(at 38.1 49.53)
-		(uuid "d9457b9a-833c-40d8-ab15-65d169be9568")
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 49.53 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a5dda050-d56e-4fca-b22e-ebba1b676585")
+		(property "Reference" "#PWR6049"
+			(at 38.1 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b5f9f6dd-e18d-4710-adea-46377876fb1a")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR6049")
+					(unit 1)
+				)
+			)
+		)
 	)
-	(no_connect
-		(at 38.1 118.11)
-		(uuid "e37669ce-fd5c-4b61-9800-b444532b1f08")
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 118.11 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7a357d30-12a5-43ba-9da6-4c5c719a6f05")
+		(property "Reference" "#PWR6118"
+			(at 38.1 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5354be58-01de-4864-96fb-1f9e21ea4060")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR6118")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(no_connect
 		(at 115.57 223.52)
@@ -4315,16 +4754,7 @@
 		)
 		(uuid "1021fda1-8864-442e-b8be-5662da52f449")
 	)
-	(wire
-		(pts
-			(xy 60.96 247.65) (xy 60.96 255.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10cf08f0-344b-4dfe-ae89-246ef069d8a3")
-	)
+
 	(wire
 		(pts
 			(xy 294.64 62.23) (xy 294.64 54.61)
@@ -4727,16 +5157,7 @@
 		)
 		(uuid "1b3d45d6-e238-45e0-a80e-c2541845ef32")
 	)
-	(wire
-		(pts
-			(xy 76.2 265.43) (xy 76.2 267.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ba56e7d-220b-49eb-916c-88197e9e80fb")
-	)
+
 	(wire
 		(pts
 			(xy 351.79 160.02) (xy 369.57 160.02)
@@ -6441,16 +6862,7 @@
 		)
 		(uuid "46f4be77-80e2-4e75-8eba-bf74d4d69c9b")
 	)
-	(wire
-		(pts
-			(xy 76.2 247.65) (xy 76.2 255.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46f98514-649c-4604-9a77-9e785145ff22")
-	)
+
 	(wire
 		(pts
 			(xy 215.9 257.81) (xy 215.9 259.08)
@@ -13485,16 +13897,7 @@
 		)
 		(uuid "f24f8180-8db9-44d0-8dca-ab80fff5affb")
 	)
-	(wire
-		(pts
-			(xy 60.96 265.43) (xy 60.96 267.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2b55dad-83a6-47eb-b88e-06d356d07fa9")
-	)
+
 	(wire
 		(pts
 			(xy 402.59 212.09) (xy 402.59 210.82)
@@ -14459,7 +14862,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 114.3 105.41 0)
 			(effects
 				(font
@@ -15127,7 +15530,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 381 82.55 0)
 			(effects
 				(font
@@ -15614,7 +16017,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 355.6 36.83 0)
 			(effects
 				(font
@@ -17542,7 +17945,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 114.3 36.83 0)
 			(effects
 				(font
@@ -18074,7 +18477,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 353.06 231.14 0)
 			(effects
 				(font
@@ -18083,7 +18486,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 353.06 231.14 0)
 			(effects
 				(font
@@ -18345,7 +18748,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 41.91 34.29 0)
 			(effects
 				(font
@@ -18354,7 +18757,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 41.91 34.29 0)
 			(effects
 				(font
@@ -18406,7 +18809,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 304.8 82.55 0)
 			(effects
 				(font
@@ -18555,7 +18958,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 139.7 36.83 0)
 			(effects
 				(font
@@ -18973,7 +19376,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 355.6 105.41 0)
 			(effects
 				(font
@@ -19191,7 +19594,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 139.7 82.55 0)
 			(effects
 				(font
@@ -19453,7 +19856,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 327.66 231.14 0)
 			(effects
 				(font
@@ -19462,7 +19865,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 327.66 231.14 0)
 			(effects
 				(font
@@ -19570,7 +19973,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "2k"
 			(at 267.97 52.07 90)
 			(effects
 				(font
@@ -19578,7 +19981,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 267.97 53.848 90)
 			(effects
 				(font
@@ -19999,7 +20402,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 257.81 125.73 0)
 			(effects
 				(font
@@ -20008,7 +20411,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 257.81 125.73 0)
 			(effects
 				(font
@@ -20299,7 +20702,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 304.8 128.27 0)
 			(effects
 				(font
@@ -20448,7 +20851,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 406.4 105.41 0)
 			(effects
 				(font
@@ -20597,7 +21000,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 355.6 128.27 0)
 			(effects
 				(font
@@ -20802,7 +21205,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "2k"
 			(at 52.07 52.07 90)
 			(effects
 				(font
@@ -20810,7 +21213,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 52.07 53.848 90)
 			(effects
 				(font
@@ -20955,7 +21358,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 41.91 57.15 0)
 			(effects
 				(font
@@ -20964,7 +21367,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 41.91 57.15 0)
 			(effects
 				(font
@@ -21218,7 +21621,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 381 128.27 0)
 			(effects
 				(font
@@ -21289,7 +21692,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "2k"
 			(at 267.97 29.21 90)
 			(effects
 				(font
@@ -21297,7 +21700,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 267.97 30.988 90)
 			(effects
 				(font
@@ -21434,7 +21837,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 88.9 82.55 0)
 			(effects
 				(font
@@ -22376,7 +22779,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 41.91 125.73 0)
 			(effects
 				(font
@@ -22385,7 +22788,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 41.91 125.73 0)
 			(effects
 				(font
@@ -22645,7 +23048,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 190.5 59.69 0)
 			(effects
 				(font
@@ -22736,7 +23139,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 86.36 231.14 0)
 			(effects
 				(font
@@ -22745,7 +23148,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 86.36 231.14 0)
 			(effects
 				(font
@@ -22847,22 +23250,22 @@
 		(dnp no)
 		(uuid "4dae803e-0311-4664-a6a9-d7517d2ec868")
 		(property "Reference" "J141"
-			(at 68.58 268.732 0)
+			(at 68.58 270.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "IDC CONN"
-			(at 68.58 251.714 0)
+		(property "Value" "BH254VS-10P"
+			(at 68.58 276.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_SMD"
+		(property "Footprint" "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical_SMD"
 			(at 67.31 260.35 0)
 			(effects
 				(font
@@ -23032,7 +23435,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 403.86 231.14 0)
 			(effects
 				(font
@@ -23041,7 +23444,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 403.86 231.14 0)
 			(effects
 				(font
@@ -23657,7 +24060,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "2k"
 			(at 267.97 97.79 90)
 			(effects
 				(font
@@ -23665,7 +24068,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 267.97 99.568 90)
 			(effects
 				(font
@@ -24472,7 +24875,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "2k"
 			(at 52.07 29.21 90)
 			(effects
 				(font
@@ -24480,7 +24883,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 52.07 30.988 90)
 			(effects
 				(font
@@ -24617,7 +25020,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 165.1 128.27 0)
 			(effects
 				(font
@@ -25106,7 +25509,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 190.5 36.83 0)
 			(effects
 				(font
@@ -25710,7 +26113,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 355.6 59.69 0)
 			(effects
 				(font
@@ -26274,7 +26677,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 88.9 36.83 0)
 			(effects
 				(font
@@ -26432,7 +26835,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 187.96 231.14 0)
 			(effects
 				(font
@@ -26441,7 +26844,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 187.96 231.14 0)
 			(effects
 				(font
@@ -26493,7 +26896,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 381 105.41 0)
 			(effects
 				(font
@@ -26988,7 +27391,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 406.4 36.83 0)
 			(effects
 				(font
@@ -27443,7 +27846,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 330.2 36.83 0)
 			(effects
 				(font
@@ -27947,7 +28350,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 41.91 80.01 0)
 			(effects
 				(font
@@ -27956,7 +28359,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 41.91 80.01 0)
 			(effects
 				(font
@@ -28393,7 +28796,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 381 59.69 0)
 			(effects
 				(font
@@ -28544,7 +28947,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 330.2 128.27 0)
 			(effects
 				(font
@@ -29112,7 +29515,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 88.9 105.41 0)
 			(effects
 				(font
@@ -29194,7 +29597,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 330.2 105.41 0)
 			(effects
 				(font
@@ -29276,7 +29679,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 304.8 105.41 0)
 			(effects
 				(font
@@ -29414,7 +29817,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "2k"
 			(at 267.97 74.93 90)
 			(effects
 				(font
@@ -29422,7 +29825,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 267.97 76.708 90)
 			(effects
 				(font
@@ -29492,7 +29895,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 114.3 82.55 0)
 			(effects
 				(font
@@ -29652,7 +30055,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 137.16 231.14 0)
 			(effects
 				(font
@@ -29661,7 +30064,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 137.16 231.14 0)
 			(effects
 				(font
@@ -30121,7 +30524,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 381 36.83 0)
 			(effects
 				(font
@@ -30203,7 +30606,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 304.8 36.83 0)
 			(effects
 				(font
@@ -30391,7 +30794,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 114.3 128.27 0)
 			(effects
 				(font
@@ -30912,7 +31315,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 190.5 105.41 0)
 			(effects
 				(font
@@ -30994,7 +31397,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 139.7 59.69 0)
 			(effects
 				(font
@@ -31277,7 +31680,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 190.5 128.27 0)
 			(effects
 				(font
@@ -31501,7 +31904,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 257.81 102.87 0)
 			(effects
 				(font
@@ -31510,7 +31913,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 257.81 102.87 0)
 			(effects
 				(font
@@ -31551,7 +31954,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "2k"
 			(at 267.97 120.65 90)
 			(effects
 				(font
@@ -31559,7 +31962,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 267.97 122.428 90)
 			(effects
 				(font
@@ -31831,7 +32234,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 406.4 82.55 0)
 			(effects
 				(font
@@ -31969,7 +32372,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "2k"
 			(at 52.07 74.93 90)
 			(effects
 				(font
@@ -31977,7 +32380,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 52.07 76.708 90)
 			(effects
 				(font
@@ -32122,7 +32525,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 257.81 57.15 0)
 			(effects
 				(font
@@ -32131,7 +32534,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 257.81 57.15 0)
 			(effects
 				(font
@@ -32423,7 +32826,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 406.4 128.27 0)
 			(effects
 				(font
@@ -32639,7 +33042,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 406.4 59.69 0)
 			(effects
 				(font
@@ -33068,7 +33471,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 378.46 231.14 0)
 			(effects
 				(font
@@ -33077,7 +33480,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 378.46 231.14 0)
 			(effects
 				(font
@@ -33712,7 +34115,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 165.1 82.55 0)
 			(effects
 				(font
@@ -34043,7 +34446,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 111.76 231.14 0)
 			(effects
 				(font
@@ -34052,7 +34455,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 111.76 231.14 0)
 			(effects
 				(font
@@ -34238,7 +34641,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 355.6 82.55 0)
 			(effects
 				(font
@@ -34767,7 +35170,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 257.81 80.01 0)
 			(effects
 				(font
@@ -34776,7 +35179,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 257.81 80.01 0)
 			(effects
 				(font
@@ -35035,7 +35438,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 330.2 59.69 0)
 			(effects
 				(font
@@ -35184,7 +35587,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 114.3 59.69 0)
 			(effects
 				(font
@@ -35456,7 +35859,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "2k"
 			(at 52.07 120.65 90)
 			(effects
 				(font
@@ -35464,7 +35867,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 52.07 122.428 90)
 			(effects
 				(font
@@ -35590,7 +35993,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "2k"
 			(at 52.07 97.79 90)
 			(effects
 				(font
@@ -35598,7 +36001,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 52.07 99.568 90)
 			(effects
 				(font
@@ -35668,7 +36071,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 330.2 82.55 0)
 			(effects
 				(font
@@ -36605,7 +37008,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 162.56 231.14 0)
 			(effects
 				(font
@@ -36614,7 +37017,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 162.56 231.14 0)
 			(effects
 				(font
@@ -36733,7 +37136,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 165.1 36.83 0)
 			(effects
 				(font
@@ -37698,7 +38101,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 165.1 105.41 0)
 			(effects
 				(font
@@ -38048,7 +38451,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 190.5 82.55 0)
 			(effects
 				(font
@@ -38787,7 +39190,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 302.26 231.14 0)
 			(effects
 				(font
@@ -38796,7 +39199,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 302.26 231.14 0)
 			(effects
 				(font
@@ -39050,7 +39453,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 88.9 59.69 0)
 			(effects
 				(font
@@ -39272,7 +39675,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 139.7 128.27 0)
 			(effects
 				(font
@@ -39421,7 +39824,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 139.7 105.41 0)
 			(effects
 				(font
@@ -40908,7 +41311,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 41.91 102.87 0)
 			(effects
 				(font
@@ -40917,7 +41320,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 41.91 102.87 0)
 			(effects
 				(font
@@ -41073,7 +41476,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 88.9 128.27 0)
 			(effects
 				(font
@@ -41223,7 +41626,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 165.1 59.69 0)
 			(effects
 				(font
@@ -41441,7 +41844,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 304.8 59.69 0)
 			(effects
 				(font
@@ -41871,7 +42274,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 257.81 34.29 0)
 			(effects
 				(font
@@ -41880,7 +42283,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 257.81 34.29 0)
 			(effects
 				(font
@@ -44586,7 +44989,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 431.8 105.41 0)
 			(effects
 				(font
@@ -44802,7 +45205,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 215.9 59.69 0)
 			(effects
 				(font
@@ -44960,7 +45363,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 429.26 231.14 0)
 			(effects
 				(font
@@ -44969,7 +45372,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 429.26 231.14 0)
 			(effects
 				(font
@@ -45461,7 +45864,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 215.9 36.83 0)
 			(effects
 				(font
@@ -45552,7 +45955,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 213.36 231.14 0)
 			(effects
 				(font
@@ -45561,7 +45964,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 213.36 231.14 0)
 			(effects
 				(font
@@ -45613,7 +46016,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 431.8 36.83 0)
 			(effects
 				(font
@@ -46038,7 +46441,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 215.9 105.41 0)
 			(effects
 				(font
@@ -46187,7 +46590,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 215.9 128.27 0)
 			(effects
 				(font
@@ -46404,7 +46807,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 431.8 82.55 0)
 			(effects
 				(font
@@ -46590,7 +46993,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 431.8 128.27 0)
 			(effects
 				(font
@@ -46739,7 +47142,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 431.8 59.69 0)
 			(effects
 				(font
@@ -47395,7 +47798,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 215.9 82.55 0)
 			(effects
 				(font
@@ -48212,9 +48615,71 @@
 		(color 0 0 0 0)
 		(uuid "c60c0b6a-741b-4c3e-875c-0a2927a0d0b8")
 	)
-	(no_connect
-		(at 38.1 140.97)
-		(uuid "a266fab9-3fda-4797-bcb4-bf7acba3ead4")
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 140.97 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3129bb12-c15f-4995-bffe-dbcf96310768")
+		(property "Reference" "#PWR6140"
+			(at 38.1 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "19bb77be-0fde-4a17-a82b-ac4e1983069e")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR6140")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(wire
 		(pts
@@ -49487,7 +49952,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 257.81 148.59 0)
 			(effects
 				(font
@@ -49496,7 +49961,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 257.81 148.59 0)
 			(effects
 				(font
@@ -49548,7 +50013,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 304.8 151.13 0)
 			(effects
 				(font
@@ -49630,7 +50095,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 355.6 151.13 0)
 			(effects
 				(font
@@ -49779,7 +50244,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 381 151.13 0)
 			(effects
 				(font
@@ -50070,7 +50535,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757769134845509632"
 			(at 41.91 148.59 0)
 			(effects
 				(font
@@ -50079,7 +50544,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+		(property "Description" "BV12C bidirectional 12V TVS SOD-323"
 			(at 41.91 148.59 0)
 			(effects
 				(font
@@ -50406,7 +50871,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 165.1 151.13 0)
 			(effects
 				(font
@@ -50926,7 +51391,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 330.2 151.13 0)
 			(effects
 				(font
@@ -51082,7 +51547,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 114.3 151.13 0)
 			(effects
 				(font
@@ -51164,7 +51629,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 190.5 151.13 0)
 			(effects
 				(font
@@ -51235,7 +51700,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "2k"
 			(at 267.97 143.51 90)
 			(effects
 				(font
@@ -51243,7 +51708,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 267.97 145.288 90)
 			(effects
 				(font
@@ -51313,7 +51778,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 406.4 151.13 0)
 			(effects
 				(font
@@ -51451,7 +51916,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "2k"
 			(at 52.07 143.51 90)
 			(effects
 				(font
@@ -51459,7 +51924,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 52.07 145.288 90)
 			(effects
 				(font
@@ -51864,7 +52329,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 139.7 151.13 0)
 			(effects
 				(font
@@ -52116,7 +52581,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 88.9 151.13 0)
 			(effects
 				(font
@@ -52558,7 +53023,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 215.9 151.13 0)
 			(effects
 				(font
@@ -52640,7 +53105,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded"
 			(at 431.8 151.13 0)
 			(effects
 				(font
@@ -53489,4 +53954,1400 @@
 		)
 	)
 	(wire (pts (xy 347.98 257.81) (xy 360.68 257.81)) (stroke (width 0) (type default)) (uuid "84e15cda-05ea-4c5b-b185-12b800210a13"))
+
+(wire (pts (xy 60.96 255.27) (xy 60.96 251.46)) (stroke (width 0) (type default)) (uuid "3a230fa0-7d0e-4462-b8a9-20d4fa1f64df"))
+(wire (pts (xy 76.2 255.27) (xy 76.2 251.46)) (stroke (width 0) (type default)) (uuid "c998be22-8d0e-4345-8506-b1a28ea13510"))
+(wire (pts (xy 60.96 251.46) (xy 76.2 251.46)) (stroke (width 0) (type default)) (uuid "da5a8161-64d8-4360-b453-5e6e0451d116"))
+(label "RAW_POS" (at 60.96 251.46 0) (effects (font (size 1 1))(justify left bottom))(uuid "8dc72b1c-95bf-4e8e-9672-72af126dcb1b"))
+(wire (pts (xy 60.96 265.43) (xy 60.96 266.7)) (stroke (width 0) (type default)) (uuid "f6d5ec84-b3d4-44dd-9b40-6cbb94383bb2"))
+(wire (pts (xy 76.2 265.43) (xy 76.2 266.7)) (stroke (width 0) (type default)) (uuid "182be37b-8408-4d05-b81b-9e610c42b584"))
+(wire (pts (xy 60.96 266.7) (xy 76.2 266.7)) (stroke (width 0) (type default)) (uuid "ccc2c210-7018-4152-b168-31a698ee7650"))
+(label "RAW_NEG" (at 76.2 266.7 180) (effects (font (size 0.9 0.9))(justify right top))(uuid "a9929b29-2f55-45cf-8d7d-53f3915e8eb2"))
+(symbol
+		(lib_id "power:+12V")
+		(at 411.48 247.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3c5e079d-6c32-4b66-90bc-d506f1b6e163")
+		(property "Reference" "#PWR7001"
+			(at 411.48 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+12V"
+			(at 411.48 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 411.48 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 411.48 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 411.48 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "92b59c4f-2001-43ee-a627-ae2f20bdb532")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR7001")
+					(unit 1)
+				)
+			)
+		)
+	)
+(wire (pts (xy 386.08 247.65) (xy 394.97 247.65)) (stroke (width 0) (type default)) (uuid "57758b80-98e7-44b6-b372-2ac6eb0b6c11"))
+(label "RAW_POS" (at 386.08 247.65 0) (effects (font (size 1 1))(justify left bottom))(uuid "e7b1696f-b10a-4640-98c9-d57c3abc3afb"))
+(wire (pts (xy 402.59 247.65) (xy 411.48 247.65)) (stroke (width 0) (type default)) (uuid "ebf6dd1c-0392-4c0d-841c-6a6296393fac"))
+(symbol
+		(lib_id "Device:D_Schottky")
+		(at 398.78 247.65 180)(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "747dce7c-c284-418d-b44e-3df5bdf80d5e")
+		(property "Reference" "D101" (at 398.78 243.84 0)(effects(font(size 1.27 1.27)))) (property "Value" "B5819W" (at 398.78 251.46 0)(effects(font(size 1.27 1.27)))) (property "Footprint" "Diode_SMD:D_SOD-123" (at 398.78 247.65 0)(effects(font(size 1 1))(hide yes))) (pin "1"
+			(uuid "3ac4b137-1351-4b50-8b95-b3d6e56f71ff")
+		)
+		(pin "2"
+			(uuid "6f4750e5-855f-4e3a-b942-35fce583bdba")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "D101")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "Device:C")
+		(at 433.07 247.65 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9322c97f-4552-4574-b8de-57617bd25bb2")
+		(property "Reference" "C443"
+			(at 433.07 244.094 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10u 35V"
+			(at 433.07 251.206 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 436.88 248.6152 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 433.07 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 433.07 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "557fe7fb-8b86-4a56-b9a4-603cab34f7c2")
+		)
+		(pin "2"
+			(uuid "b7cedc94-41be-4833-b552-1a84c0d38c15")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "C443")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "power:GND")
+		(at 429.26 247.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e584f0a9-1e0a-4816-a188-cef9cf64015e")
+		(property "Reference" "#PWR8001"
+			(at 429.26 254 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 429.26 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 429.26 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 429.26 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 429.26 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e3487d8f-676c-4b21-9c72-c65614a351b2")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR8001")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "power:+12V")
+		(at 440.69 247.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a5b9ccca-7afb-490d-b24c-353091ddf1e4")
+		(property "Reference" "#PWR8002"
+			(at 440.69 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+12V"
+			(at 440.69 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 440.69 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 440.69 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 440.69 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8cf2ae44-f309-4bca-b4b7-10c7a4fbb2eb")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR8002")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "Device:C")
+		(at 455.93 247.65 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5ba55801-c9f8-4dae-99b7-5a38b3e88cb7")
+		(property "Reference" "C445"
+			(at 455.93 244.094 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10u 35V"
+			(at 455.93 251.206 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 459.74 248.6152 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 455.93 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 455.93 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "48e57545-0513-4c25-944d-a9bd7b51e8f4")
+		)
+		(pin "2"
+			(uuid "3d0a2cf5-a4a6-4c98-81cf-af35108cea60")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "C445")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "power:GND")
+		(at 452.12 247.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6a6c7ea8-67d7-40fa-b116-e0fd47721629")
+		(property "Reference" "#PWR8011"
+			(at 452.12 254 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 452.12 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 452.12 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 452.12 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 452.12 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a6a99ee0-7199-42b7-85cd-3915b0357178")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR8011")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "power:+12V")
+		(at 463.55 247.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "52b8f2ac-0603-458e-810b-1df11de2cdd6")
+		(property "Reference" "#PWR8012"
+			(at 463.55 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+12V"
+			(at 463.55 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 463.55 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 463.55 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 463.55 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fd1bdb0d-181d-43d1-8fff-08a549919f14")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR8012")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "Device:C")
+		(at 478.79 247.65 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1b20d4b0-4f1a-4935-9145-b37680de4d5f")
+		(property "Reference" "C447"
+			(at 478.79 244.094 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10u 35V"
+			(at 478.79 251.206 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 482.6 248.6152 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 478.79 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 478.79 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d9ecc4d0-ce31-4022-93e3-2a9bbedd4590")
+		)
+		(pin "2"
+			(uuid "188317f9-1df6-44d5-a3b1-72523d1028ed")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "C447")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "power:GND")
+		(at 474.98 247.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c792244b-36ce-497d-bbca-91417432e34e")
+		(property "Reference" "#PWR8021"
+			(at 474.98 254 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 474.98 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 474.98 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 474.98 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 474.98 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ba26cfea-139b-42fc-8860-72c7c8e03689")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR8021")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "power:+12V")
+		(at 486.41 247.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "46e8e29a-ebb0-4910-91b1-058acaadd14d")
+		(property "Reference" "#PWR8022"
+			(at 486.41 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+12V"
+			(at 486.41 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 486.41 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 486.41 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 486.41 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d6b3cdd1-6ee5-49ec-a9f4-673772a6c5e5")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR8022")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "power:-12V")
+		(at 411.48 267.97 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c4e94261-886b-4c18-9605-ae867060e886")
+		(property "Reference" "#PWR7101"
+			(at 411.48 270.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "-12V"
+			(at 411.48 272.034 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 411.48 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 411.48 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"-12V\""
+			(at 411.48 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "749b8961-67bd-4de5-a0ab-605391ed8478")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR7101")
+					(unit 1)
+				)
+			)
+		)
+	)
+(wire (pts (xy 386.08 267.97) (xy 394.97 267.97)) (stroke (width 0) (type default)) (uuid "95f4a9af-242c-489d-a6d1-9c210c0bc650"))
+(label "RAW_NEG" (at 386.08 267.97 0) (effects (font (size 1 1))(justify left bottom))(uuid "b1f6479f-1fea-49bc-a135-f31397d65067"))
+(wire (pts (xy 402.59 267.97) (xy 411.48 267.97)) (stroke (width 0) (type default)) (uuid "4743102f-661f-47fe-8267-fe817d7368ee"))
+(symbol
+		(lib_id "Device:D_Schottky")
+		(at 398.78 267.97 0)(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5b532c0d-47ce-4ac9-bfe7-b4606a221393")
+		(property "Reference" "D102" (at 398.78 264.16 0)(effects(font(size 1.27 1.27)))) (property "Value" "B5819W" (at 398.78 271.78000000000003 0)(effects(font(size 1.27 1.27)))) (property "Footprint" "Diode_SMD:D_SOD-123" (at 398.78 267.97 0)(effects(font(size 1 1))(hide yes))) (pin "1"
+			(uuid "421f531f-e6f8-4457-b7f1-7e84dfad5d15")
+		)
+		(pin "2"
+			(uuid "7a5faa0d-52ec-4c2b-8938-7437745fb60e")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "D102")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "Device:C")
+		(at 433.07 267.97 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "74d896df-a67f-4dd2-a499-d3ce1b015228")
+		(property "Reference" "C444"
+			(at 433.07 264.414 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10u 35V"
+			(at 433.07 271.526 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 436.88 268.9352 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 433.07 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 433.07 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "956a3f6d-13b4-4b0e-a326-4e4abda5e659")
+		)
+		(pin "2"
+			(uuid "fdb4e083-cff5-46b3-b1f7-3c21ac543d6d")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "C444")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "power:GND")
+		(at 429.26 267.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "64302149-fda5-40d1-9dad-877a361a9ca5")
+		(property "Reference" "#PWR8101"
+			(at 429.26 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 429.26 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 429.26 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 429.26 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 429.26 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3a5e5cab-1407-4209-8d21-e0fee153b2c9")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR8101")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "power:-12V")
+		(at 440.69 267.97 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ba553efc-6a73-4842-a3a1-ca5789b3f419")
+		(property "Reference" "#PWR8102"
+			(at 440.69 270.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "-12V"
+			(at 440.69 272.034 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 440.69 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 440.69 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"-12V\""
+			(at 440.69 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "eac7699e-d38e-41c8-862f-15bf245a5979")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR8102")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "Device:C")
+		(at 455.93 267.97 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "551e6316-2306-479e-af42-9f0ef3d0db28")
+		(property "Reference" "C446"
+			(at 455.93 264.414 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10u 35V"
+			(at 455.93 271.526 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 459.74 268.9352 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 455.93 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 455.93 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "88592595-d96d-4ab7-880c-e73808cd53c1")
+		)
+		(pin "2"
+			(uuid "07941442-8c40-4fdf-abd5-524a55fa3200")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "C446")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "power:GND")
+		(at 452.12 267.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e25bbec6-1b28-4a45-8a40-572ec2ac311d")
+		(property "Reference" "#PWR8111"
+			(at 452.12 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 452.12 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 452.12 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 452.12 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 452.12 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fa9cdaa8-d5fa-44f8-a569-39b267fcddc9")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR8111")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "power:-12V")
+		(at 463.55 267.97 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d41e94b9-130c-4a8b-9679-1b122500408b")
+		(property "Reference" "#PWR8112"
+			(at 463.55 270.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "-12V"
+			(at 463.55 272.034 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 463.55 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 463.55 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"-12V\""
+			(at 463.55 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b526051f-a185-415c-8dc2-ad17d694bc8f")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR8112")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "Device:C")
+		(at 478.79 267.97 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0ca2431b-a69b-45a7-ac5b-340add8df17c")
+		(property "Reference" "C448"
+			(at 478.79 264.414 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10u 35V"
+			(at 478.79 271.526 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 482.6 268.9352 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 478.79 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 478.79 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c4b867d7-4978-49f5-b2ca-6c5136de313f")
+		)
+		(pin "2"
+			(uuid "71b86104-c70b-4da8-8f7c-3394773c8ccd")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "C448")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "power:GND")
+		(at 474.98 267.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "06dbd09c-3e01-45e4-b8ba-174725186947")
+		(property "Reference" "#PWR8121"
+			(at 474.98 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 474.98 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 474.98 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 474.98 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 474.98 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d7071f9f-babe-4b5e-8386-864d3cc7b453")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR8121")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "power:-12V")
+		(at 486.41 267.97 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f18ac3a4-56a8-44ae-9474-82c6f33b250f")
+		(property "Reference" "#PWR8122"
+			(at 486.41 270.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "-12V"
+			(at 486.41 272.034 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 486.41 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 486.41 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"-12V\""
+			(at 486.41 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "79a070c2-5540-4253-83ff-f99aa7e1e631")
+		)
+		(instances
+			(project "(400) MATRIX MIXER"
+				(path "/7ec314c6-c8fe-4f92-9929-b760e9c3b371"
+					(reference "#PWR8122")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+(wire (pts (xy 436.88 247.65) (xy 440.69 247.65)) (stroke (width 0) (type default)) (uuid "3dac6ca0-fe05-41b7-b3f4-19ceff5b5546"))
+(wire (pts (xy 459.74 247.65) (xy 463.55 247.65)) (stroke (width 0) (type default)) (uuid "7ed9d4a9-1dd6-449c-b3fe-dc270c4951e3"))
+(wire (pts (xy 482.6 247.65) (xy 486.41 247.65)) (stroke (width 0) (type default)) (uuid "31b9e9a0-9efd-4dcd-8aa6-d3dba620e87e"))
+(wire (pts (xy 436.88 267.97) (xy 440.69 267.97)) (stroke (width 0) (type default)) (uuid "fa93b8be-e9ca-4e6b-b627-786abd709daf"))
+(wire (pts (xy 459.74 267.97) (xy 463.55 267.97)) (stroke (width 0) (type default)) (uuid "d40822c6-b79d-47fa-9eca-9a3c744eaeaf"))
+(wire (pts (xy 482.6 267.97) (xy 486.41 267.97)) (stroke (width 0) (type default)) (uuid "a523fd8f-4bf5-4a43-90f6-7c8f2066104d"))
 )

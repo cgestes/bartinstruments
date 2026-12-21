@@ -54,9 +54,9 @@ assert filler.Fill(board.Zones()), 'Final ground fill failed'
 
 def label(text,x,y,size=.8):
     t=k.PCB_TEXT(board);t.SetText(text);t.SetLayer(k.B_SilkS);t.SetMirrored(True);t.SetTextSize(vec(size,size));t.SetTextThickness(k.FromMM(.12));t.SetPosition(vec(x,y));board.Add(t)
-label('-12V / RED',84.5,41.5,1)
-label('b:raid 6x6',84.5,66,1.1)
-label('REV 1.1 DRAFT',84.5,69,.8)
+label('-12V / RED',84.5,61.65,.85)
+label('b:raid 6x6',84.5,67,1.1)
+label('REV 1.2 DRAFT',84.5,69,.8)
 for row in csv.DictReader((P/'panel-28hp-centres.csv').open()):
     if row['coordinate_feature']!='jack_axis':continue
     label(row['function'].replace('_',''),float(row['x_mm']),float(row['y_mm'])+.8)

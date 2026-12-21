@@ -1,10 +1,10 @@
 [
   {
     "original_unavailable_id": "b-art_eurorack:Alpha9mmDUALGANG wave4",
-    "selected_footprint": "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical",
-    "source": "KiCad 9.0.2 installed footprint distribution",
-    "upstream_reference": "https://github.com/KiCad/kicad-footprints/blob/master/Potentiometer_THT.pretty/Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical.kicad_mod",
-    "sha256": "a714f8c5025ceef33a095a81993c85c330a62e828861cc90dd8d5efddf8468b3",
+    "selected_footprint": "Matrix_Mixer_Controls:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Grounded",
+    "source": "Derived from KiCad 9.0.2 CircularHoles. Both frame holes use grounded pad 1 with 2.8 mm lands and 1.8 mm drills. Courtyard follows the smaller lands.",
+    "upstream_reference": "https://github.com/KiCad/kicad-footprints/blob/master/Potentiometer_THT.pretty/Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_CircularHoles.kicad_mod",
+    "sha256": "df4953aba3a00a4d788d357afd22428447311fc104c14316af44a983ba4fb438",
     "pad_names": [
       "1",
       "2",

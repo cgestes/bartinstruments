@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="142mm" height="128.5mm" viewBox="0 0 142 128.5" stroke-linejoin="round" stroke-linecap="round">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="141.9mm" height="128.5mm" viewBox="0 0 141.9 128.5" stroke-linejoin="round" stroke-linecap="round">
 <title>B:RAID / Stereo matrix / 28 HP — Gold hatch</title>
 <desc>Front view with simulated ENIG, white legends and removable hardware overlay. Concept only.</desc>
 <defs>
@@ -20,7 +20,7 @@
 </g><g id="knob"><circle r="4.92" fill="#17181a" stroke="#595a58" stroke-width=".16"/><circle r="4.23" fill="#28292b" stroke="#090909" stroke-width=".33"/>
 <path d="M0 -4.58 V-1.6" fill="none" stroke="#f7f5eb" stroke-width="0.59"/>
 </g><g id="jack"><circle r="4.9" fill="#777873" stroke="#babbb2" stroke-width=".2"/><circle r="4.21" fill="#c7c6bb"/><circle r="3.42" fill="#272829"/><circle r="2.66" fill="#878880"/><circle r="1.85" fill="#060708"/></g></defs>
-<rect width="142" height="128.5" fill="#101112"/>
+<rect width="141.9" height="128.5" fill="#101112"/>
 <rect class="mount-slot-concept" x="5" y="1.4" width="5" height="3.2" rx="1.6" fill="#e6e5de"/>
 <rect class="mount-slot-concept" x="5" y="123.9" width="5" height="3.2" rx="1.6" fill="#e6e5de"/>
 <rect class="mount-slot-concept" x="132" y="1.4" width="5" height="3.2" rx="1.6" fill="#e6e5de"/>

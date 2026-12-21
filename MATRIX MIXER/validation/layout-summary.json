@@ -1,9 +1,9 @@
 {
   "kicad_version": "9.0.2+dfsg-1",
-  "checked_at_utc": "2026-12-20T21:58:14.610953+00:00",
+  "checked_at_utc": "2026-12-21T00:57:32+0000",
   "status": "Routed prototype; not hardware tested",
   "panel_mm": [
-    142,
+    141.9,
     128.5
   ],
   "panel_hp": 28,
@@ -17,12 +17,12 @@
     "In2.Cu",
     "B.Cu"
   ],
-  "components": 286,
-  "named_pads": 856,
+  "components": 294,
+  "named_pads": 944,
   "panel_axes_checked": 60,
-  "nets": 191,
-  "tracks": 1931,
-  "vias": 363,
+  "nets": 187,
+  "tracks": 2082,
+  "vias": 297,
   "unconnected_items": 0,
   "pcb_drc_violations": 0,
   "schematic_parity_issues": 0,
@@ -33,16 +33,18 @@
   "inner_ground_plane_regions": 1,
   "power_trace_lengths_by_width_mm": {
     "+12V": {
-      "0.15": 184.644,
-      "0.4": 0.501,
-      "0.5": 103.982
+      "0.5": 289.035
     },
     "-12V": {
-      "0.15": 199.72,
-      "0.25": 0.811,
-      "0.3": 0.432,
-      "0.4": 0.106,
-      "0.5": 60.552
+      "0.5": 272.701
+    },
+    "/RAW_POS": {
+      "0.5": 16.87
+    },
+    "/RAW_NEG": {
+      "0.5": 16.911
     }
-  }
+  },
+  "via_drill_paste_overlaps": 0,
+  "via_drill_minimum_paste_gap_mm": 0.17
 }
