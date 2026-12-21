@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Matrix_Mixer_Controls")(type "KiCad")(uri "${KIPRJMOD}/../Matrix_Mixer_Controls.pretty")(options "")(descr "Standard Alpha RD902F and PJ398SM controls selected for the PCB draft"))
+  (lib (name "Braid2")(type "KiCad")(uri "${KIPRJMOD}/Braid2.pretty")(options "")(descr "Prototype controls"))
+)
