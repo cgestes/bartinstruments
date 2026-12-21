@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'jlcpcb'
 VCA = {f'U{n}' for n in range(600, 606)}
 # Supplier 0 degree footprint relative to KiCad, checked in verify_fab.py.
-ADJUST = {'C2057264': 270, 'C7430196': 270, 'C492446': 270, 'C2501': 180}
+ADJUST = {'C2057264': 270, 'C2873620': 270, 'C7430196': 270, 'C492446': 270, 'C2501': 180}
 MANUAL = {
     'SSI2164': ('SSI2164S-TU', 'SOIC-16 narrow, 1.27 mm pitch. Pin 1 lower right in rear view.'),
     'A10k': ('Alpha RD902F-40-00D dual A10k', 'Confirm taper, shaft and panel height on sample.'),

@@ -1,6 +1,8 @@
 #!/usr/bin/python3
 """Check board and panel coordinates with KiCad 9's Python bindings."""
 from pathlib import Path
+from collections import defaultdict
+import heapq
 import math, csv
 import pcbnew as k
 
@@ -41,6 +43,44 @@ assert neg.GetNetname()=='/RAW_NEG' and pos.GetNetname()=='/RAW_POS'
 red = next(t for t in board.GetDrawings() if isinstance(t,k.PCB_TEXT) and 'RED' in t.GetText())
 assert red.GetPosition().y > neg.GetPosition().y > pos.GetPosition().y
 print('PASS 78 control and indicator centres,',len(via_centres),'vias clear of SMD pads, red stripe at negative rail')
+
+
+def bypass_length(cap, supply):
+    # Limit the connection to wide tracks on the component side, without vias.
+    assert cap.GetNetname() == supply.GetNetname() == '+12V'
+    graph = defaultdict(list)
+    for t in tracks:
+        if isinstance(t, k.PCB_VIA) or t.GetLayer() != k.B_Cu:
+            continue
+        if t.GetNetname() != cap.GetNetname() or k.ToMM(t.GetWidth()) < .5:
+            continue
+        a, b = xy(t.GetStart()), xy(t.GetEnd())
+        graph[a].append(b)
+        graph[b].append(a)
+
+    def terminal(pad):
+        on_pad = [pt for pt in graph if pad.HitTest(k.VECTOR2I_MM(*pt))]
+        return min(on_pad, key=lambda pt: math.dist(pt, xy(pad.GetPosition())))
+
+    queue = [(0, terminal(cap))]
+    target = terminal(supply)
+    seen = set()
+    while queue:
+        length, pt = heapq.heappop(queue)
+        if pt == target:
+            return length
+        if pt in seen:
+            continue
+        seen.add(pt)
+        for end in graph[pt]:
+            heapq.heappush(queue, (length + math.dist(pt, end), end))
+    raise AssertionError('C421 must connect to U401 on B.Cu at 0.50 mm minimum width')
+
+
+length = bypass_length(board.FindFootprintByReference('C421').FindPadByNumber('2'),
+                       board.FindFootprintByReference('U401').FindPadByNumber('4'))
+assert length <= 3, length
+print(f'PASS U401 pin 4 to C421, {length:.2f} mm of 0.50 mm or wider B.Cu')
 
 
 def outline(b):

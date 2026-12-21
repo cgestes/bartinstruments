@@ -18,7 +18,7 @@ RED,LED_0402_1005Metric,C71911,16-213SDRC/S530-A3/TR8,12,31365,-40℃~+85℃ 120
 10k,R_0402_1005Metric,C190095,RT0402BRD0710KL,145,649236,-55℃~+155℃ 10kΩ 50V 62.5mW Thin Film Resistor ±0.1% ±25ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C190095
 3.3k,R_0402_1005Metric,C25890,0402WGF3301TCE,12,1940787,-55℃~+155℃ 3.3kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C25890
 1M,R_0402_1005Metric,C26083,0402WGF1004TCE,12,2050671,-55℃~+155℃ 1MΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C26083
-1k,R_0402_1005Metric,C11702,0402WGF1001TCE,13,14385321,-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C11702
+1k,R_0402_1005Metric,C427241,ERJPA2F1001X,13,25446,-55℃~+155℃ 1kΩ 200mW 50V Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C427241
 499,R_0402_1005Metric,C4125,0402WGF4990TCE,24,509734,-55℃~+155℃ 499Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C4125
 20k,R_0402_1005Metric,C25765,0402WGF2002TCE,1,2427830,-55℃~+155℃ 20kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C25765
 100k,R_0402_1005Metric,C25741,0402WGF1003TCE,1,9721665,-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C25741
@@ -26,4 +26,5 @@ RED,LED_0402_1005Metric,C71911,16-213SDRC/S530-A3/TR8,12,31365,-40℃~+85℃ 120
 0.1,R_0805_2012Metric,C327057,RL0805FR-7W0R1L,2,55449,100mΩ 250mW Thick Film Resistor ±1% ±600ppm/℃ 0805 Chip Resistor - Surface Mount ROHS,https://jlcpcb.com/partdetail/C327057
 BAV70,SOT-23,C2501,"BAV70,215",24,1516324,1 Pair Common Cathode 1.25V@150mA 100V 215mA 250mW 4A 4ns 500nA@80V SOT-23 Switching Diodes ROHS,https://jlcpcb.com/partdetail/C2501
 LM339B,TSSOP14_Pin1,C7430196,LM339BIPWR,6,4276,-40℃~+125℃ 0.5nA 1us 1us 2V~36V 3.5nA 36V 370uV 800uA Four channels TTL、CMOS TSSOP-14 Comparators ROHS,https://jlcpcb.com/partdetail/C7430196
-OPA1679,TSSOP14_Pin1,C2057264,OPA1679IPWR,18,9839,-40℃~+85℃ 0.0001% 2.25V~18V、4.5V~36V 2.5mA 4-Channel ESD protection TSSOP-14 Audio Amplifiers ROHS,https://jlcpcb.com/partdetail/C2057264
+OPA1679,TSSOP14_Pin1,C2057264,OPA1679IPWR,15,9839,-40℃~+85℃ 0.0001% 2.25V~18V、4.5V~36V 2.5mA 4-Channel ESD protection TSSOP-14 Audio Amplifiers ROHS,https://jlcpcb.com/partdetail/C2057264
+OPA4991,TSSOP14_Pin1,C2873620,OPA4991IPWR,3,2006,"-20V~-1.35V、1.35V~20V -40℃~+125℃ 10.8nV/√Hz@1kHz 10pA 10pA 125uV 130dB 2.7V~40V 21V/us 300nV/℃ 4 4.5MHz 560uA 75mA Enable/shutdown function、EMI filtering/RF suppression Rail-to-Rail Input, Rail-to-Rail Output TSSOP-14 Operational Amplifier ROHS",https://jlcpcb.com/partdetail/C2873620

@@ -130,6 +130,13 @@ def assembly(z, board):
               for r in line['Locations'].split(',')]
     assert len(manual) == len(set(manual)) == 72 and set(manual) == footprints.keys() - bom.keys()
     assert bom.keys() == cpl.keys() and len(cpl) == 621 and set(bom.values()) == by_code.keys()
+    # The same footprints also fit the previous, lower-rated parts.
+    for code, mpn, refs in [
+        ('C427241', 'ERJPA2F1001X', {f'R{n}' for n in range(501, 511)} | {'R527', 'R528', 'R853'}),
+        ('C2873620', 'OPA4991IPWR', {'U401', 'U402', 'U403'}),
+    ]:
+        assert {ref for ref, part in bom.items() if part == code} == refs, code
+        assert by_code[code]['MPN'] == mpn, code
     assert Counter(r['Layer'] for r in cpl.values()) == {'Top':24, 'Bottom':597}
     for side, ext in [('Top', 't'), ('Bottom', 'b')]:
         copper = layer(z, '.g'+ext+'l')
@@ -163,7 +170,8 @@ def assembly(z, board):
     assert pads['J141']['1'].y < pads['J141']['10'].y
     assert sum(isinstance(o, Line) and abs(o.x1-14.75)<4.5 and abs(o.y1+69.65)<.6
                for o in layer(z, '.gbo')) >= 20
-    print('PASS 28 order codes, 621 placements,', sum(c in library for c in bom.values()),
+    print('PASS', len(by_code), 'order codes,', len(cpl), 'placements,',
+          sum(c in library for c in bom.values()),
           'polarized orientations, 96 bare VCA pads and lower negative stripe')
 
 

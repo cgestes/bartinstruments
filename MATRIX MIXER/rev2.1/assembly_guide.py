@@ -92,7 +92,7 @@ for x in (15,115):
 label(121,275,'100 mm',11,ink,True)
 c.showPage()
 
-page(2, 'Rear assembly    /    pin orientation', 'Viewed from the rear with the top edge up. Compare the pad markers with the assembly preview.')
+page(2, 'Rear assembly    /    pin orientation', 'Rear view, top edge up. Fit OPA4991 at U401–U403 and OPA1679 at U404–U409 and U606–U614.')
 scale = 1.28
 def transform(x,y):
     return 105 + (71-x)*scale, 50+(-y-9.25)*scale

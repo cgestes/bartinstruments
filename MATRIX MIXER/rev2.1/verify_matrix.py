@@ -134,7 +134,7 @@ def verify(path):
             assert net(jack,'S')==gnd
             assert nets[net(jack,'TN')]=={(jack,'TN')}
     for ref in [f'U{n}' for n in range(401,410)]:
-        assert value(ref)=='OPA1679'
+        assert value(ref) == ('OPA4991' if ref in {'U401','U402','U403'} else 'OPA1679')
         assert net(ref,4)=='+12V' and net(ref,11)=='-12V'
         assert all((ref,str(pin)) in pins for pin in range(1,15))
     # Pin 1 is the cathode. Each raw supply must end at one diode.
@@ -159,6 +159,7 @@ def verify(path):
             one_between('R','10k',tap,'+12V')
             one_between('R','4.7k',tap,gnd)
             buf=f'U{612+i//2}'
+            assert value(buf)=='OPA1679'
             assert net(buf,4)=='+12V' and net(buf,11)=='-12V'
             o,m,p=[(1,2,3),(7,6,5),(8,9,10),(14,13,12)][2*(i%2)+z]
             assert net(buf,o)==net(buf,m)==f'/C{"PN"[z]}{i+1}'
